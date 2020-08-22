@@ -27,7 +27,13 @@ Habitica cuenta con una pagina principal donde se muestra un dashboard con el qu
 
 ### Exploración de funcionalidades principales
 ### Perfil
+Desde esta opción de configuración, es posible ajustar diferentes datos correspondientes al perfil del jugador y editar el personaje del juego. Aspectos como el cabello, el color de piel, seleccionar la clase del avatar (guerrero, mago, curandero o ladrón), cada una de estas clases cuenta con características y habilidades especiales para avanzar durante el desarrollo del juego.
 
+![](https://github.com/cataco/automation2020/blob/master/habitica/characters.png)
+
+En esta sección se realizan ajustes de la cuenta, tales como cambiar la contraseña o el nombre de usuario, suscrbirse a una de las versiones pagas que ofrece la aplicación, al igual como ver los mensajes recibidos de otros jugadores.
+
+![](https://github.com/cataco/automation2020/blob/master/habitica/profile.png)
 
 
 ### 1. Tasks
