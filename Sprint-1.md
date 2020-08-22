@@ -54,8 +54,10 @@ Las tareas pendientes son aquellas que no requieren un tiempo límite para reali
 
 ![](https://github.com/cataco/automation2020/blob/master/habitica/toDos.png)
 
-### 2. Invnetory 
-screenshot
+### 2. Inventory 
+Este modulo permite al jugador conocer el estado actual de su inventario que puede ser Items (elementos de apoyo para el jugador), equipo (incluye los elementos propios del personaje como armadura) y mascotas o animales adquiridos. Cada uno de estos objetos del inventario se pueden ir obteniendo en el juego a medida que el jugador cumple tareas o pueden ser comprados. En la siguiente imagen vemos cómo se ve el dashboard de inventario para la aplicación web. El mismo menu se puede observar en la aplicación móvil.
+
+![](https://github.com/cataco/automation2020/blob/master/habitica/InventoryWebApp.png)
 
 ### 3. Shops
 Esta sección permite comprar artículos para el personaje con las monedas y gemas que se han adquirido al completar diferentes tareas o hábitos. Existen 3 secciones diferentes por donde se pueden comprar los artículos
@@ -64,16 +66,22 @@ Es el mercado general donde los usuarios pueden comprar artículos de equipo par
 #### 3.2. Quests
 Los jugadores pueden comprar misiones en la tienda, estas misiones son de largo plazo lo que motiva a los jugadores a completar diferentes tareas diarias para alcanzar múltiples hitos de una misión y registrar su progreso.
 #### 3.3. Seasonal Shop
-Las tiendas de temparada únicamente se obren durante los eventos _Grand Galas_ en donde se venden artículos especiales y exclusivos de temporada.
+Las tiendas de temporada únicamente se obren durante los eventos _Grand Galas_ en donde se venden artículos especiales y exclusivos de temporada.
 
 ![](https://github.com/cataco/automation2020/blob/master/habitica/shops.png)
 
 ### 4. Party
+El jugador tiene la opción de crear una "Party" con este modulo de la aplicación, lo cual tiene como funcionalidad crear un espacio en el que se pueden invitar a otros jugadores de Habitica para cumplir entre todos uno o mas retos. Es un modulo que permite la interacción de usuarios en el juego para conseguir metas como equipo. Adicionalmente permite tener un chat con esos jugadores invitados y hacer seguimiento del progreso de cada uno de los integrantes respecto a los retos propuestos.
+
+![](https://github.com/cataco/automation2020/blob/master/habitica/PartyWebApp.png)
 
 ### 5. Guilds
 Los gremios son grupos sociales que permiten la interacción entre jugadores para discutir temas de interés común. Por ejemplo existen guilds de solo estudiantes, programadores, artistas, etc. Esta es la forma en la que se crea una comunidad entorno a la aplicación y los intereses de los jugadores. Los guilds pueden ser públicos; cualquier jugador puede unirse al gremio. O privados; en los cuales para unirse se requiere de una invitación por parte de un miembro activo del gremio.
 
-## 1. Wikipedia
+### 6. Group
+
+
+## 2. Wikipedia
 
 ### Descripción
 Es una aplicación open source que brinda el acceso a una gran cantidad de información de cualquier tipo en más de 300 idiomas, su eje principal es la construcción y alimentación colaborativa de información por parte de los usuarios que se registran y acceden a ella, esta distribuida en 5 secciones: Home, Listas, Historial, Edición y Otros
