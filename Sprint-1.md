@@ -79,7 +79,11 @@ El jugador tiene la opción de crear una "Party" con este modulo de la aplicaci�
 Los gremios son grupos sociales que permiten la interacción entre jugadores para discutir temas de interés común. Por ejemplo existen guilds de solo estudiantes, programadores, artistas, etc. Esta es la forma en la que se crea una comunidad entorno a la aplicación y los intereses de los jugadores. Los guilds pueden ser públicos; cualquier jugador puede unirse al gremio. O privados; en los cuales para unirse se requiere de una invitación por parte de un miembro activo del gremio.
 
 ### 6. Group
+Esta es una opción reciente de la aplicación que solo se puede acceder con una versión paga de la misma. Actualmente solo es vivible en la aplicación web. Tiene como objetivo mejorar la interacción entre diferentes usuarios, para completar, seguir, revisar tareas en equipo.
 
+![](https://github.com/cataco/automation2020/blob/master/habitica/Group.png)
+
+### Challenges
 
 ## 2. Wikipedia
 
