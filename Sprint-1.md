@@ -66,3 +66,26 @@ Las tiendas de temparada únicamente se obren durante los eventos _Grand Galas_ 
 
 ### 5. Guilds
 Los gremios son grupos sociales que permiten la interacción entre jugadores para discutir temas de interés común. Por ejemplo existen guilds de solo estudiantes, programadores, artistas, etc. Esta es la forma en la que se crea una comunidad entorno a la aplicación y los intereses de los jugadores. Los guilds pueden ser públicos; cualquier jugador puede unirse al gremio. O privados; en los cuales para unirse se requiere de una invitación por parte de un miembro activo del gremio.
+
+## 1. Wikipedia
+
+### Descripción
+Es una aplicación open source que brinda el acceso a una gran cantidad de información de cualquier tipo en más de 300 idiomas, su eje principal es la construcción y alimentación colaborativa de información por parte de los usuarios que se registran y acceden a ella, esta distribuida en 5 secciones: Home, Listas, Historial, Edición y Otros
+
+### Exploración de funcionalidades principales
+
+
+### 1. Home
+Consiste en una pantalla en donde se pone a disposición del usuario información aleatoria de articulos mas relevantes a la fecha.
+
+### 2. Listas 
+Corresponde a la sección de almacenamiento de articulos que han sido seleccionados y guardados por el usuario.
+
+### 3. Historial
+Brinda la opción de acceso rápido a los articulos a los cuales se ha accedido con aterioridad.
+
+### 4. Edición
+Enfocada en la construcción colaborativa de información y el crecimiento continuo de la aplicación permitiendo la edición de articulos.
+
+### 5. Otros
+Permite realizar configuraciones de idioma, aspecto, privacidad, retroalimentación de la aplicación y brinda el acceso para conocer mas acerca de wikipedia, soporte y ayuda.
