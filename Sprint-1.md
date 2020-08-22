@@ -47,3 +47,8 @@ Las tareas pendientes son aquellas que no requieren un tiempo límite para reali
 
 2. Invnetory 
 screenshot
+
+3. Shops
+Esta sección permite comprar artículos para el personaje con las monedas y gemas que se han adquirido al completar diferentes tareas o hábitos. Existen 3 secciones diferentes por donde se pueden comprar los artículos
+3.1. Market
+Es el mercado general donde los usuarios pueden comprar artículos de equipo para su personaje o ítems, ademas ofrece la posibilidad de vender artículos que se hayan adquirido anteriormente
