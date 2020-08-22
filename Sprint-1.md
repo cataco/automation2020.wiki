@@ -28,7 +28,22 @@ Habitica cuenta con una pagina principal donde se muestra un dashboard con el qu
 ### Exploración de funcionalidades principales
 
 1. Tasks
-screenshot
+* **Hábitos**
+Los hábitos que configura el usuario pueden ser positivos o negativos en función de dicha configuración el jugador adquiere o pierde puntos de experiencia y oro.
+
+![](https://github.com/cataco/automation2020/blob/master/habitica/habits.png)
+
+
+* **Tareas diarias**
+Estas son las que el jugador debe completar de forma diaria (rutina) y planificada, a medida que se van completando el usuario las marca como completadas. Al completar cada tarea el jugador gana puntos de experiencia mientras que por cada tarea que no realice se le restan puntos de salud.
+
+![](https://github.com/cataco/automation2020/blob/master/habitica/dailies.png)
+
+
+* **To Do's**
+Las tareas pendientes son aquellas que no requieren un tiempo límite para realizarlas, a diferencia de las tareas anteriores no se restan puntos de salud o experiencia en caso de no completarlas.
+
+![](https://github.com/cataco/automation2020/blob/master/habitica/toDos.png)
 
 2. Invnetory 
 screenshot
