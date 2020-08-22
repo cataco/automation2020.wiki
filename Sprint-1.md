@@ -16,9 +16,11 @@ Es una aplicación de juego open source, cuyo objetivo es mantener a los usuario
 Habitica cuenta con una pagina principal donde se muestra un dashboard con el que el jugador puede hacer seguimiento y mantenimiento de sus diferentes tareas, al igual que puede revisar el estado de salud de su personaje (el cual pierde salud a medida que incumple las metas asociadas a sus hábitos o tareas). Igualmente se cuenta con una serie de recompensas a medida que se cumple con cada uno de los hábitos o tareas del jugador. A continuación vemos esta pagina principal:
 
 * **Aplicación Web**
+
 ![](https://github.com/cataco/automation2020/blob/master/habitica/WebAppDashboard.png)
 
 * **Aplicación Móvil**
+
 ![](https://github.com/cataco/automation2020/blob/master/habitica/MobileAppDashboard.jpeg)
 
 ### Exploración de funcionalidades principales
