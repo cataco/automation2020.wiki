@@ -20,13 +20,14 @@ Habitica cuenta con una pagina principal donde se muestra un dashboard con el qu
 ![](https://github.com/cataco/automation2020/blob/master/habitica/WebAppDashboard.png)
 
 * **Aplicación Móvil**
+<img src="https://github.com/cataco/automation2020/blob/master/habitica/MobileAppDashboard.jpeg" style="zoom:40%;" />
 
-![](https://github.com/cataco/automation2020/blob/master/habitica/MobileAppDashboard.jpeg)
+Es posible hacer registro en la aplicación por medio de cuenta de Google, Facebook, Apple sign up o registro con un correo convencional.
 
 ### Exploración de funcionalidades principales
 
-1. Login: TODO
+1. Tasks
 screenshot
 
-2. Crear Contenido: permite subir doc. 
+2. Invnetory 
 screenshot
