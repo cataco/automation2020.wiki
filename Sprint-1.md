@@ -83,7 +83,10 @@ Esta es una opción reciente de la aplicación que solo se puede acceder con una
 
 ![](https://github.com/cataco/automation2020/blob/master/habitica/Group.png)
 
-### Challenges
+### 7. Challenges
+Este modulo permite crear y hacer seguimiento a retos propios y también explorar retos públicos creados por otro usuarios, a los que es posible unirse para cumplir con las tareas de los mismos.
+
+![](https://github.com/cataco/automation2020/blob/master/habitica/challenges.png)
 
 ## 2. Wikipedia
 
