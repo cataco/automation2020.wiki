@@ -71,21 +71,36 @@ Los gremios son grupos sociales que permiten la interacción entre jugadores par
 
 ### Descripción
 Es una aplicación open source que brinda el acceso a una gran cantidad de información de cualquier tipo en más de 300 idiomas, su eje principal es la construcción y alimentación colaborativa de información por parte de los usuarios que se registran y acceden a ella, esta distribuida en 5 secciones: Home, Listas, Historial, Edición y Otros
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/Home.JPG)
+
+
 
 ### Exploración de funcionalidades principales
 
 
 ### 1. Home
 Consiste en una pantalla en donde se pone a disposición del usuario información aleatoria de articulos mas relevantes a la fecha.
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/Home.JPG)
+
 
 ### 2. Listas 
 Corresponde a la sección de almacenamiento de articulos que han sido seleccionados y guardados por el usuario.
 
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/listas.JPG)
+
 ### 3. Historial
 Brinda la opción de acceso rápido a los articulos a los cuales se ha accedido con aterioridad.
+
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/Historial.JPG)
 
 ### 4. Edición
 Enfocada en la construcción colaborativa de información y el crecimiento continuo de la aplicación permitiendo la edición de articulos.
 
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/Home.JPG)
+
 ### 5. Otros
 Permite realizar configuraciones de idioma, aspecto, privacidad, retroalimentación de la aplicación y brinda el acceso para conocer mas acerca de wikipedia, soporte y ayuda.
+
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/otros.JPG)
+
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/settings.JPG)
