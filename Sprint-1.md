@@ -71,8 +71,8 @@ Los gremios son grupos sociales que permiten la interacción entre jugadores par
 
 ### Descripción
 Es una aplicación open source que brinda el acceso a una gran cantidad de información de cualquier tipo en más de 300 idiomas, su eje principal es la construcción y alimentación colaborativa de información por parte de los usuarios que se registran y acceden a ella, esta distribuida en 5 secciones: Home, Listas, Historial, Edición y Otros
-![](https://github.com/cataco/automation2020/blob/master/Wikipedia/Home.JPG)
 
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/Home.JPG)
 
 
 ### Exploración de funcionalidades principales
@@ -80,8 +80,8 @@ Es una aplicación open source que brinda el acceso a una gran cantidad de infor
 
 ### 1. Home
 Consiste en una pantalla en donde se pone a disposición del usuario información aleatoria de articulos mas relevantes a la fecha.
-![](https://github.com/cataco/automation2020/blob/master/Wikipedia/Home.JPG)
 
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/Home.JPG)
 
 ### 2. Listas 
 Corresponde a la sección de almacenamiento de articulos que han sido seleccionados y guardados por el usuario.
