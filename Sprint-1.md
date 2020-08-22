@@ -11,7 +11,14 @@
 ## 1. Habitica
 
 ### Descripción
-TODO y link github
+Es una aplicación de juego open source, cuyo objetivo es mantener a los usuarios (jugadores) motivados para que por medio de un juego de roles logren definir, hacer seguimiento y alcanzar una serie de tareas personales. Se busca mejorar los hábitos de vida del jugador, el cual puede definir tres tipos de tareas: hábitos, tareas diarias y tareas pendientes (To Do's).
+
+Habitica cuenta con una pagina principal donde se muestra un dashboard con el que el jugador puede hacer seguimiento y mantenimiento de sus diferentes tareas, al igual que puede revisar el estado de salud de su personaje (el cual pierde salud a medida que incumple las metas asociadas a sus hábitos o tareas). Igualmente se cuenta con una serie de recompensas a medida que se cumple con cada uno de los hábitos o tareas del jugador. A continuación vemos esta pagina principal:
+
+* **Aplicación Web**
+
+* **Aplicación Móvil**
+
 
 ### Exploración de funcionalidades principales
 
