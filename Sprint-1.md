@@ -13,6 +13,8 @@
 ### Descripción
 Es una aplicación de juego open source, cuyo objetivo es mantener a los usuarios (jugadores) motivados para que por medio de un juego de roles logren definir, hacer seguimiento y alcanzar una serie de tareas personales. Se busca mejorar los hábitos de vida del jugador, el cual puede definir tres tipos de tareas: hábitos, tareas diarias y tareas pendientes (To Do's).
 
+Es posible hacer registro en la aplicación por medio de cuenta de Google, Facebook, Apple sign up o registro con un correo convencional.
+
 Habitica cuenta con una pagina principal donde se muestra un dashboard con el que el jugador puede hacer seguimiento y mantenimiento de sus diferentes tareas, al igual que puede revisar el estado de salud de su personaje (el cual pierde salud a medida que incumple las metas asociadas a sus hábitos o tareas). Igualmente se cuenta con una serie de recompensas a medida que se cumple con cada uno de los hábitos o tareas del jugador. A continuación vemos esta pagina principal:
 
 * **Aplicación Web**
@@ -20,9 +22,8 @@ Habitica cuenta con una pagina principal donde se muestra un dashboard con el qu
 ![](https://github.com/cataco/automation2020/blob/master/habitica/WebAppDashboard.png)
 
 * **Aplicación Móvil**
-<img src="https://github.com/cataco/automation2020/blob/master/habitica/MobileAppDashboard.jpeg" style="zoom:40%;" />
+<img src="https://github.com/cataco/automation2020/blob/master/habitica/MobileAppDashboard.jpeg" style="zoom:10%;" />
 
-Es posible hacer registro en la aplicación por medio de cuenta de Google, Facebook, Apple sign up o registro con un correo convencional.
 
 ### Exploración de funcionalidades principales
 
