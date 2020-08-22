@@ -26,8 +26,11 @@ Habitica cuenta con una pagina principal donde se muestra un dashboard con el qu
 
 
 ### Exploración de funcionalidades principales
+### Perfil
 
-1. Tasks
+
+
+### 1. Tasks
 * **Hábitos**
 Los hábitos que configura el usuario pueden ser positivos o negativos en función de dicha configuración el jugador adquiere o pierde puntos de experiencia y oro.
 
@@ -45,10 +48,21 @@ Las tareas pendientes son aquellas que no requieren un tiempo límite para reali
 
 ![](https://github.com/cataco/automation2020/blob/master/habitica/toDos.png)
 
-2. Invnetory 
+### 2. Invnetory 
 screenshot
 
-3. Shops
+### 3. Shops
 Esta sección permite comprar artículos para el personaje con las monedas y gemas que se han adquirido al completar diferentes tareas o hábitos. Existen 3 secciones diferentes por donde se pueden comprar los artículos
-3.1. Market
-Es el mercado general donde los usuarios pueden comprar artículos de equipo para su personaje o ítems, ademas ofrece la posibilidad de vender artículos que se hayan adquirido anteriormente
+#### 3.1. Market
+Es el mercado general donde los usuarios pueden comprar artículos de equipo para su personaje o ítems, ademas ofrece la posibilidad de vender artículos que se hayan adquirido anteriormente.
+#### 3.2. Quests
+Los jugadores pueden comprar misiones en la tienda, estas misiones son de largo plazo lo que motiva a los jugadores a completar diferentes tareas diarias para alcanzar múltiples hitos de una misión y registrar su progreso.
+#### 3.3. Seasonal Shop
+Las tiendas de temparada únicamente se obren durante los eventos _Grand Galas_ en donde se venden artículos especiales y exclusivos de temporada.
+
+![](https://github.com/cataco/automation2020/blob/master/habitica/shops.png)
+
+### 4. Party
+
+### 5. Guilds
+Los gremios son grupos sociales que permiten la interacción entre jugadores para discutir temas de interés común. Por ejemplo existen guilds de solo estudiantes, programadores, artistas, etc. Esta es la forma en la que se crea una comunidad entorno a la aplicación y los intereses de los jugadores. Los guilds pueden ser públicos; cualquier jugador puede unirse al gremio. O privados; en los cuales para unirse se requiere de una invitación por parte de un miembro activo del gremio.
