@@ -137,4 +137,39 @@ Permite realizar configuraciones de idioma, aspecto, privacidad, retroalimentaci
 Ghost es una aplicación open source enfocada en facilitar las publicaciones de contenido para bloggers o publicaciones online. Ghost presenta varias herramientas como el manejo de membresías o el envío de correos masivos que le permiten al usuario ampliar su audiencia, corregir su texto, rastrear y manejar su contenido de manera fácil y eficiente. Ghost cuenta con una membresía pero también permite a los desarrolladores trabajar con ella por medio de docker o el código fuente.
 
 ### Exploración de funcionalidades principales
+
 ### 1. Home
+Página inicial de la aplicación, en ella un usuario puede entrar, registrarse, acceder a la información del producto, etc.
+![Home page](https://github.com/cataco/automation2020/blob/master/ghost/Screenshot_20200823_143456.png)
+
+### 2. publishing
+Página que describe el principal producto de ghost, porque se destaca ante la competencia y que ventajas tiene.
+![publishing](https://github.com/cataco/automation2020/blob/master/ghost/Screenshot_20200823_101906.png)
+
+### 3. memberships
+Página que describe formas de crear membresias y como manejar la audiencia de los post.
+![memberships](https://github.com/cataco/automation2020/blob/master/ghost/Screenshot_20200823_101939.png)
+
+### 4. integration
+Página que contiene lista de aplicaciones con las cuales se puede integrar ghost, si uno selecciona una de ellas, se encuentra una guia de los pasos a seguir para realizar la integración
+![integration](https://github.com/cataco/automation2020/blob/master/ghost/Screenshot_20200823_102059.png)
+
+### 5. themes
+Página que contiene una lista de colecciones de estilos para aplicar a tus post los cuales se pueden comprar.
+![themes](https://github.com/cataco/automation2020/blob/master/ghost/Screenshot_20200823_102120.png)
+
+### 6. costumers
+página que muestra los comentarios de los anteriores clientes que han utilizado ghost
+![costumers](https://github.com/cataco/automation2020/blob/master/ghost/Screenshot_20200823_145848.png)
+
+### 7. pricing
+Esta página contiene los precios de la aplicación y una comparacion entre hacerlo por ghost o hacerlo por separado 
+![pricing](https://github.com/cataco/automation2020/blob/master/ghost/Screenshot_20200823_145923.png)
+
+### 8. guides
+Esta página contiene guías para que los usuarios puedan crear sus publicaciones y trabajen con la aplicación 
+![guides](https://github.com/cataco/automation2020/blob/master/ghost/Screenshot_20200823_145958.png)
+
+### 9. developers
+Esta página contiene la documentación para trabajar con ghost, permite acceder a los recursos de la aplicación, da acceso al codigo fuente, etc.
+![developers](https://github.com/cataco/automation2020/blob/master/ghost/Screenshot_20200823_145906.png)
