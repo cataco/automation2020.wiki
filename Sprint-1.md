@@ -104,22 +104,27 @@ Consiste en una pantalla en donde se pone a disposición del usuario informació
 
 ![](https://github.com/cataco/automation2020/blob/master/Wikipedia/Home.JPG)
 
-### 2. Listas 
+### 2. Articulos
+En los millones de articulos que posee Wikipedia para su lectura se puede agregar a listas, compartir, traduccion y ediccion de cada uno de los articulos si se encuentra algún error y por el cual Wikipedea es colaborativa
+
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/articulo.JPG)
+
+### 3. Listas 
 Corresponde a la sección de almacenamiento de articulos que han sido seleccionados y guardados por el usuario.
 
 ![](https://github.com/cataco/automation2020/blob/master/Wikipedia/listas.JPG)
 
-### 3. Historial
+### 4. Historial
 Brinda la opción de acceso rápido a los articulos a los cuales se ha accedido con aterioridad.
 
 ![](https://github.com/cataco/automation2020/blob/master/Wikipedia/Historial.JPG)
 
-### 4. Edición
+### 5. Edición
 Enfocada en la construcción colaborativa de información y el crecimiento continuo de la aplicación permitiendo la edición de articulos.
 
 ![](https://github.com/cataco/automation2020/blob/master/Wikipedia/edit.JPG)
 
-### 5. Otros
+### 6. Otros
 Permite realizar configuraciones de idioma, aspecto, privacidad, retroalimentación de la aplicación y brinda el acceso para conocer mas acerca de wikipedia, soporte y ayuda.
 
 ![](https://github.com/cataco/automation2020/blob/master/Wikipedia/otros.JPG)
