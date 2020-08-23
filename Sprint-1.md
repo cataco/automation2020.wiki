@@ -117,7 +117,7 @@ Brinda la opción de acceso rápido a los articulos a los cuales se ha accedido 
 ### 4. Edición
 Enfocada en la construcción colaborativa de información y el crecimiento continuo de la aplicación permitiendo la edición de articulos.
 
-![](https://github.com/cataco/automation2020/blob/master/Wikipedia/Home.JPG)
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/edit.JPG)
 
 ### 5. Otros
 Permite realizar configuraciones de idioma, aspecto, privacidad, retroalimentación de la aplicación y brinda el acceso para conocer mas acerca de wikipedia, soporte y ayuda.
