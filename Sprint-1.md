@@ -130,3 +130,11 @@ Permite realizar configuraciones de idioma, aspecto, privacidad, retroalimentaci
 ![](https://github.com/cataco/automation2020/blob/master/Wikipedia/otros.JPG)
 
 ![](https://github.com/cataco/automation2020/blob/master/Wikipedia/settings.JPG)
+
+## 3. ghost
+
+### Descripción
+Ghost es una aplicación open source enfocada en facilitar las publicaciones de contenido para bloggers o publicaciones online. Ghost presenta varias herramientas como el manejo de membresías o el envío de correos masivos que le permiten al usuario ampliar su audiencia, corregir su texto, rastrear y manejar su contenido de manera fácil y eficiente. Ghost cuenta con una membresía pero también permite a los desarrolladores trabajar con ella por medio de docker o el código fuente.
+
+### Exploración de funcionalidades principales
+### 1. Home
