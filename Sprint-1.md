@@ -171,5 +171,9 @@ Esta página contiene guías para que los usuarios puedan crear sus publicacione
 ![guides](https://github.com/cataco/automation2020/blob/master/ghost/Screenshot_20200823_145958.png)
 
 ### 9. developers
-Esta página contiene la documentación para trabajar con ghost, permite acceder a los recursos de la aplicación, da acceso al codigo fuente, etc.
-![developers](https://github.com/cataco/automation2020/blob/master/ghost/Screenshot_20200823_145906.png)
+La empresa ofrece distinas modalidades para hacer uso de la aplicacion, entre ella se encuentra: el software como servicio, para ser usada desde el navegador hosteado por ellos, y la instalacion local para ser ejecutada en el navegador. El sistema ofrece distinas opciones de depliegue como docker, npm, onclick install y es soportado por diferentes sistemas operativos como windows, mac y linux
+![developers](https://github.com/cataco/automation2020/blob/master/ghost/setup.PNG)
+
+### 10. dashboard de la aplicacion en ejecucion
+Esta es la pantalla inicial de la aplicacion, donde se encuentra el menu de herramientas para empezar a desarrollar la publicacion.
+![developers](https://github.com/cataco/automation2020/blob/master/ghost/ghost.PNG)
