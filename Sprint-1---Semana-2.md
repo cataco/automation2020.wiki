@@ -50,12 +50,10 @@ A continuación presentamos los principales casos de uso para un jugador de Habi
 
 
 ## Ghost
-### Diagrama de uso
 ![](https://github.com/cataco/automation2020/blob/master/ghost/GUI%20Ghost%20-%20Page%202.png)
-### Entidades
-![](https://github.com/cataco/automation2020/blob/master/ghost/GUI%20Ghost%20-%20Page%203.png)
-### Modelo GUI
-Para consultar este modelo dirijase al siguiente [https://github.com/cataco/automation2020/blob/master/ghost/GUI%20Ghost%20-%20Page%201.pdf](enlace)
+
+
+
 
 
 ## Wikipedia
@@ -82,6 +80,7 @@ En la siguiente imagen puede ver el modelo de GUI y navegación para Habitica ve
 
 En este [link](https://jcardenascandes93.github.io/habiticadroidbot.github.io/) se encuentran los resultados obtenidos con __droidbot__
 ## Ghost
+Para consultar este modelo dirijase al siguiente [https://github.com/cataco/automation2020/blob/master/ghost/GUI%20Ghost%20-%20Page%201.pdf](enlace)
 
 ## Wikipedia
 En este [link](https://github.com/cataco/automation2020/blob/master/Wikipedia/droidbot) se encuentran los resultados obtenidos con __droidbot__
@@ -100,6 +99,9 @@ Como podemos ver, el **Jugador** es la entidad principal quien tiene relación c
 
 ## Wikipedia
 ![](https://github.com/cataco/automation2020/blob/master/Wikipedia/modelo%20uso/dominio.png)
+
+## Ghost
+![](https://github.com/cataco/automation2020/blob/master/ghost/GUI%20Ghost%20-%20Page%203.png)
 
 # Modelo de Contexto
 
