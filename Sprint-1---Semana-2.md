@@ -117,6 +117,9 @@ Como podemos ver, el **Jugador** es la entidad principal quien tiene relación c
 
 ## Funcionalidades soportadas
 
+### Funcionalidades Generales soportadas
+* Generación y almacenamiento de reportes con resultados de la ejecución de las pruebas de cada aplicación.
+* Uso de comandos para la ejecución de pruebas en modo headless y no headless.
 * Flujos E2E que incluyen Login y Registro para cada una de las aplicaciones web y móviles presentadas en este documento.
 
 ### Habitica (Web y Móvil)
@@ -133,7 +136,12 @@ Como podemos ver, el **Jugador** es la entidad principal quien tiene relación c
 * 
 
 ### Ghost
-* 
+* Flujo E2E para CRUD paginas
+* Flujo E2E para CRUD posts
+* Flujo E2E para CRUD de tags
+* Flujo E2E para CRUD staff
+* Flujo E2E para CRUD de navegación en el flujo de diseño
+* Flujo E2E para Exportar, importar y borrar contenido en el laboratorio
 
 ## Modelo de Componentes
 
