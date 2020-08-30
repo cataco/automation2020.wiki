@@ -151,7 +151,7 @@ A continuación presentamos el diagrama de componentes propuesto para la impleme
 
 También contamos con un modulo de pruebas el cual contendrá las diferentes clases o entidades con la lógica de los flujos de prueba para cada escenario. Inicialmente proponemos implementar este modulo haciendo uso de Cypress para las pruebas de aplicaciones web. Este modulo de pruebas hará uso de cada componente de dominio de cada aplicación, al igual que del componente de generación de reportes para crearlos y almacenarlos con los resultados de las pruebas.
 
-
+![](https://github.com/cataco/automation2020/blob/master/Componentes.jpg)
 
 ## Modelo de Despliegue
 
