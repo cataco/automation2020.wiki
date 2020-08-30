@@ -80,6 +80,14 @@ En este [link](https://jcardenascandes93.github.io/habiticadroidbot.github.io/) 
 
 # Modelo de Dominio
 
+## Habitica
+
+A continuación presentamos el modelo de dominio de Habitica que aplica tanto para version web como movil. Los principales elementos relacionados a las funcionalidades descritas anteriormente se pueden observan, junto con sus principales atributos y relaciones.
+
+Como podemos ver, el **Jugador** es la entidad principal quien tiene relación con los principales componentes que hacen parte de su juego tales como **Tareas** (que pueden ser **Habitos**, **Pendientes**, Tareas **diarias** o **recompensas**), **Inventario** de los elementos obtenidos en el juego o comprados por la opción de **Compras**,  **Retos** que también pueden asociarse a un **Party** y **Guilds**.
+
+![](https://github.com/cataco/automation2020/blob/master/habitica/Dominio.jpg)
+
 ## Wikipedia
 ![](https://github.com/cataco/automation2020/blob/master/Wikipedia/modelo%20uso/dominio.png)
 
