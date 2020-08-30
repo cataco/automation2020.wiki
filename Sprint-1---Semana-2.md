@@ -79,7 +79,7 @@ En este [link](https://jcardenascandes93.github.io/habiticadroidbot.github.io/) 
 ## Wikipedia
 En este [link](https://github.com/cataco/automation2020/blob/master/Wikipedia/droidbot) se encuentran los resultados obtenidos con __droidbot__
 
-![](https://github.com/cataco/automation2020/blob/master/Wikipedia/modelo%20uso/droidbot.jpg)
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/funcionalidad/droidbot.JPG)
 
 # Modelo de Dominio
 
