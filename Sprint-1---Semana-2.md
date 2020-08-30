@@ -4,36 +4,47 @@
 A continuación presentamos los principales casos de uso para un jugador de Habitica:
 
 * Modelo de Uso de Login y Registro:
+
 ![](https://github.com/cataco/automation2020/blob/master/habitica/CasoUso-Registro.png)
 
 * Modelo de uso de Perfil de usuario:
 
 
 * Modelo des uso de Tareas del juagdor:
-> Habitos:
+1. Habitos:
+
 ![](https://github.com/cataco/automation2020/blob/master/habitica/CasoUso-Habitos.png)
 
-> Tareas Diarias:
+2. Tareas Diarias:
+
 ![](https://github.com/cataco/automation2020/blob/master/habitica/CasoUso-daily.png)
 
-> Pendientes:
+3. Pendientes:
+
 ![](https://github.com/cataco/automation2020/blob/master/habitica/CasoUso-ToDo.png)
 
-> Recompensas:
+4. Recompensas:
+
 ![](https://github.com/cataco/automation2020/blob/master/habitica/CasoUso-Recompensas.png)
 
 * Modelo de uso de Inventario:
+
 ![](https://github.com/cataco/automation2020/blob/master/habitica/CasoUso-Inventario.png)
 
 * Modelo de uso de Tiendas:
 
+
 * Modelo de uso de Party:
+
 ![](https://github.com/cataco/automation2020/blob/master/habitica/CasoUso-Party.png)
 
 * Modelo de Uso de Guilds:
 
+
 * Modelo de uso de Retos:
+
 ![](https://github.com/cataco/automation2020/blob/master/habitica/CasoUso-Challenges.png)
+
 
 ## Ghost
 
