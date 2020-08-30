@@ -11,6 +11,7 @@ Model de uso desde el Home:
 ![](https://github.com/cataco/automation2020/blob/master/Wikipedia/modelo%20uso/Home.png)
 
 Modelo de Uso desde el articulo:
+
 ![](https://github.com/cataco/automation2020/blob/master/Wikipedia/modelo%20uso/articulo.png)
 
 # Modelo de GUI
