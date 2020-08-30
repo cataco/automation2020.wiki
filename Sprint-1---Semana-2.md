@@ -73,6 +73,7 @@ En la siguiente imagen puede ver el modelo de GUI y navegación para Habitica ve
 
 ## Habitica Movil
 
+
 ## Ghost
 
 ## Wikipedia
