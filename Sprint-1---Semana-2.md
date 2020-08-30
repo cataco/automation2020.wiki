@@ -101,7 +101,7 @@ Como podemos ver, el **Jugador** es la entidad principal quien tiene relación c
 ![](https://github.com/cataco/automation2020/blob/master/Wikipedia/modelo%20uso/dominio.png)
 
 ## Ghost
-![](https://github.com/cataco/automation2020/blob/master/ghost/GUI%20Ghost%20-%20Page%203.png)
+![](https://github.com/cataco/automation2020/blob/master/ghost/GUI%20Ghost%20-%20Page%203%20(1).png)
 
 # Modelo de Contexto
 
