@@ -50,6 +50,13 @@ A continuación presentamos los principales casos de uso para un jugador de Habi
 
 
 ## Ghost
+### Diagrama de uso
+![](https://github.com/cataco/automation2020/blob/master/ghost/GUI%20Ghost%20-%20Page%202.png)
+### Entidades
+![](https://github.com/cataco/automation2020/blob/master/ghost/GUI%20Ghost%20-%20Page%203.png)
+### Modelo GUI
+Para consultar este modelo dirijase al siguiente [https://github.com/cataco/automation2020/blob/master/ghost/GUI%20Ghost%20-%20Page%201.pdf](enlace)
+
 
 ## Wikipedia
 El usuario de wikipedia tiene dos vista importantes durante la aplicación bien sea desde el Home o directamente desde un articulo de la enciclopedia, a continuación veremos los dos modelos de uso:
