@@ -73,7 +73,7 @@ En la siguiente imagen puede ver el modelo de GUI y navegación para Habitica ve
 
 ## Habitica Movil
 
-En este ![link](https://jcardenascandes93.github.io/habiticadroidbot.github.io/) se encuentran los resultados de la herramienta droidbot
+En este [link](https://jcardenascandes93.github.io/habiticadroidbot.github.io/) se encuentran los resultados obtenidos con __droidbot__
 ## Ghost
 
 ## Wikipedia
