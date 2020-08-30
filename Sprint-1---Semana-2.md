@@ -113,5 +113,26 @@ Como podemos ver, el **Jugador** es la entidad principal quien tiene relación c
 
 ![](https://github.com/cataco/automation2020/blob/master/Wikipedia/modelo%20uso/contexto.png)
 
+# Arquitectura de Aplicación de Pruebas Automatizadas
 
-# Modelo de Despliegue
+## Funcionalidades soportadas
+
+* Flujos E2E que incluyen Login y Registro para cada una de las aplicaciones web y móviles presentadas en este documento.
+
+### Habitica (Web y Móvil)
+* Flujo E2E de CRUD para diferentes tipos de tareas.
+* Flujo E2E de CRUD para Retos.
+* Flujo E2E para buscar Reto público y unirse al mismo.
+* Flujo E2E de CRUD para Guilds.
+* Flujo E2E para buscar un Guild público y unirse al mismo.
+* Flujo E2E de CRUD para Party.
+* Flujo E2E para comprar artículos en la tienda y posteriormente consultarlos en el Inventario.
+* Flujo E2E para editar el perfil del jugador.
+
+### Wikipedia
+* 
+
+### Ghost
+* 
+
+## Modelo de Despliegue
