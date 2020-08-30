@@ -8,7 +8,7 @@ A continuación presentamos los principales casos de uso para un jugador de Habi
 ![](https://github.com/cataco/automation2020/blob/master/habitica/CasoUso-Registro.png)
 
 * Modelo de uso de Perfil de usuario:
-
+![](https://github.com/cataco/automation2020/blob/master/habitica/casosUso/casosPerfil.png)
 
 * Modelo des uso de Tareas del juagdor:
 1. Habitos:
@@ -32,14 +32,14 @@ A continuación presentamos los principales casos de uso para un jugador de Habi
 ![](https://github.com/cataco/automation2020/blob/master/habitica/CasoUso-Inventario.png)
 
 * Modelo de uso de Tiendas:
-
+![](https://github.com/cataco/automation2020/blob/master/habitica/casosUso/casosTienda.png)
 
 * Modelo de uso de Party:
 
 ![](https://github.com/cataco/automation2020/blob/master/habitica/CasoUso-Party.png)
 
 * Modelo de Uso de Guilds:
-
+![](https://github.com/cataco/automation2020/blob/master/habitica/casosUso/casosGremios.png)
 
 * Modelo de uso de Retos:
 
