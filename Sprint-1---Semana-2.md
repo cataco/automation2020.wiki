@@ -147,6 +147,11 @@ Como podemos ver, el **Jugador** es la entidad principal quien tiene relación c
 * Flujo E2E para Exportar, importar y borrar contenido en el laboratorio
 
 ## Modelo de Componentes
+A continuación presentamos el diagrama de componentes propuesto para la implementación de la aplicación de pruebas. Podemos observar que tenemos un modulo para cada una de las aplicaciones bajo prueba, el cual contendrá las entidades propuestas en cada uno de los modelos de dominio presentados en este documento.
+
+También contamos con un modulo de pruebas el cual contendrá las diferentes clases o entidades con la lógica de los flujos de prueba para cada escenario. Inicialmente proponemos implementar este modulo haciendo uso de Cypress para las pruebas de aplicaciones web. Este modulo de pruebas hará uso de cada componente de dominio de cada aplicación, al igual que del componente de generación de reportes para crearlos y almacenarlos con los resultados de las pruebas.
+
 
 
 ## Modelo de Despliegue
+
