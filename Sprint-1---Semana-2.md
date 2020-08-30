@@ -77,6 +77,9 @@ En este [link](https://jcardenascandes93.github.io/habiticadroidbot.github.io/) 
 ## Ghost
 
 ## Wikipedia
+En este [link](https://github.com/cataco/automation2020/blob/master/Wikipedia/droidbot/index.html) se encuentran los resultados obtenidos con __droidbot__
+
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/modelo%20uso/droidbot.png)
 
 # Modelo de Dominio
 
