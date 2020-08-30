@@ -30,13 +30,14 @@ En la siguiente imagen puede ver el modelo de GUI y navegación para Habitica ve
 
 ## Wikipedia
 
-![](https://github.com/cataco/automation2020/blob/master/Wikipedia/modelo%20uso/contexto.png)
-
-
 # Modelo de Dominio
 
 # Modelo de Contexto
 
 ## Wikipedia
+
+
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/modelo%20uso/contexto.png)
+
 
 # Modelo de Despliegue
