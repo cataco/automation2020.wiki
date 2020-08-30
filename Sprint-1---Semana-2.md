@@ -93,6 +93,11 @@ Como podemos ver, el **Jugador** es la entidad principal quien tiene relación c
 
 # Modelo de Contexto
 
+## Habitica
+
+![](https://github.com/cataco/automation2020/blob/master/habitica/Habitica-Contexto.png)
+
+
 ## Wikipedia
 
 
