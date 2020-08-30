@@ -7,11 +7,11 @@
 ## Wikipedia
 El usuario de wikipedia tiene dos vista importantes durante la aplicación bien sea desde el Home o directamente desde un articulo de la enciclopedia, a continuación veremos los dos modelos de uso:
 
-Model de uso desde el Home:
+*Model de uso desde el Home:
 
 ![](https://github.com/cataco/automation2020/blob/master/Wikipedia/modelo%20uso/Home.png)
 
-Modelo de Uso desde el articulo:
+*Modelo de Uso desde el articulo:
 
 ![](https://github.com/cataco/automation2020/blob/master/Wikipedia/modelo%20uso/articulo.png)
 
