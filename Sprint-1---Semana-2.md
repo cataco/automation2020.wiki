@@ -133,7 +133,10 @@ Como podemos ver, el **Jugador** es la entidad principal quien tiene relación c
 * Flujo E2E para editar el perfil del jugador.
 
 ### Wikipedia
-* 
+* Flujo E2E de búsqueda
+* Flujo E2E de compartir
+* Flujo E2E de guardar articulo
+* Flujo E2E Traducir articulo
 
 ### Ghost
 * Flujo E2E para CRUD paginas
@@ -144,5 +147,6 @@ Como podemos ver, el **Jugador** es la entidad principal quien tiene relación c
 * Flujo E2E para Exportar, importar y borrar contenido en el laboratorio
 
 ## Modelo de Componentes
+
 
 ## Modelo de Despliegue
