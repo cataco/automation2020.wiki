@@ -135,4 +135,6 @@ Como podemos ver, el **Jugador** es la entidad principal quien tiene relación c
 ### Ghost
 * 
 
+## Modelo de Componentes
+
 ## Modelo de Despliegue
