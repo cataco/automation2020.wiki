@@ -76,6 +76,9 @@ En la siguiente imagen puede ver el modelo de GUI y navegación para Habitica ve
 
 # Modelo de Dominio
 
+## Wikipedia
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/modelo%20uso/dominio.png)
+
 # Modelo de Contexto
 
 ## Wikipedia
