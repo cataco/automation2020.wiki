@@ -155,7 +155,7 @@ También contamos con un modulo de pruebas el cual contendrá las diferentes cla
 
 ## Modelo de Despliegue
 
-La arquitectura de despliegue cuenta con una intancia donde se ejetuca un terminal Android sobre la cual se realiza la instalacion de las aplicaciones mobiles Wikipedia y Habitica. Por otra parte se tiene una intancia donde a traves de contenedores se realiza la instalacion de Ghost y el modulo de pruebas sobre el que se ejecutaran todos los escenarios de pruebas definidos anteriormente.
+La arquitectura de despliegue cuenta con una intancia donde se ejetuca un terminal Android sobre la cual se realiza la instalacion de las aplicaciones mobiles Wikipedia y Habitica. Por otra parte se tiene una intancia donde a traves de contenedores se realiza la instalacion de Ghost y el modulo de pruebas sobre el que se ejecutaran todos los escenarios de pruebas definidos anteriormente. Adicionalmente se dispone de un componente para almacenar los reportes que se generen para cada una de las pruebas
 
 ![](https://github.com/cataco/automation2020/blob/master/Habitica%20Web%20App%20Navigation-Despliegue.png)
 
