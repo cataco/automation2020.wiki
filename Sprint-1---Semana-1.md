@@ -93,7 +93,7 @@ Este modulo permite crear y hacer seguimiento a retos propios y también explora
 ### Descripción
 Es una aplicación open source que brinda el acceso a una gran cantidad de información de cualquier tipo en más de 300 idiomas, su eje principal es la construcción y alimentación colaborativa de información por parte de los usuarios que se registran y acceden a ella, esta distribuida en 5 secciones: Home, Listas, Historial, Edición y Otros
 
-![](https://github.com/cataco/automation2020/blob/master/Wikipedia/Home.JPG)
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/funcionalidad/Home.JPG)
 
 
 ### Exploración de funcionalidades principales
@@ -102,34 +102,34 @@ Es una aplicación open source que brinda el acceso a una gran cantidad de infor
 ### 1. Home
 Consiste en una pantalla en donde se pone a disposición del usuario información aleatoria de articulos mas relevantes a la fecha.
 
-![](https://github.com/cataco/automation2020/blob/master/Wikipedia/Home.JPG)
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/funcionalidad/Home.JPG)
 
 ### 2. Articulos
 En los millones de articulos que posee Wikipedia para su lectura se puede agregar a listas, compartir, traduccion y ediccion de cada uno de los articulos si se encuentra algún error y por el cual Wikipedea es colaborativa
 
-![](https://github.com/cataco/automation2020/blob/master/Wikipedia/articulo.JPG)
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/funcionalidad/articulo.JPG)
 
 ### 3. Listas 
 Corresponde a la sección de almacenamiento de articulos que han sido seleccionados y guardados por el usuario.
 
-![](https://github.com/cataco/automation2020/blob/master/Wikipedia/listas.JPG)
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/funcionalidad/listas.JPG)
 
 ### 4. Historial
 Brinda la opción de acceso rápido a los articulos a los cuales se ha accedido con aterioridad.
 
-![](https://github.com/cataco/automation2020/blob/master/Wikipedia/Historial.JPG)
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/funcionalidad/Historial.JPG)
 
 ### 5. Edición
 Enfocada en la construcción colaborativa de información y el crecimiento continuo de la aplicación permitiendo la edición de articulos.
 
-![](https://github.com/cataco/automation2020/blob/master/Wikipedia/edit.JPG)
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/funcionalidad/edit.JPG)
 
 ### 6. Otros
 Permite realizar configuraciones de idioma, aspecto, privacidad, retroalimentación de la aplicación y brinda el acceso para conocer mas acerca de wikipedia, soporte y ayuda.
 
-![](https://github.com/cataco/automation2020/blob/master/Wikipedia/otros.JPG)
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/funcionalidad/otros.JPG)
 
-![](https://github.com/cataco/automation2020/blob/master/Wikipedia/settings.JPG)
+![](https://github.com/cataco/automation2020/blob/master/Wikipedia/funcionalidad/settings.JPG)
 
 ## 3. ghost
 
