@@ -80,7 +80,7 @@ En la siguiente imagen puede ver el modelo de GUI y navegación para Habitica ve
 
 En este [link](https://jcardenascandes93.github.io/habiticadroidbot.github.io/) se encuentran los resultados obtenidos con __droidbot__
 ## Ghost
-Para consultar este modelo dirijase al siguiente [https://github.com/cataco/automation2020/blob/master/ghost/GUI%20Ghost%20-%20Page%201.pdf](enlace)
+Para consultar este modelo dirijase al siguiente [ghost gui model](https://github.com/cataco/automation2020/blob/master/ghost/GUI%20Ghost%20-%20Page%201.pdf)
 
 ## Wikipedia
 En este [link](https://github.com/cataco/automation2020/blob/master/Wikipedia/droidbot) se encuentran los resultados obtenidos con __droidbot__
