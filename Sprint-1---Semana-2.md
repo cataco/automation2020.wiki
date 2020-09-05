@@ -164,5 +164,5 @@ Los componentes presentados tienen como objetivo soportar las funcionalidades pr
 
 La arquitectura de despliegue cuenta con una instancia donde se ejetuca un terminal Android sobre la cual se realiza la instalación de las aplicaciones mobiles Wikipedia y Habitica. Por otra parte se tiene una intancia donde a través de contenedores se realiza la instalación de Ghost, el módulo de pruebas el cual se divide en dos componentes; aquel que ejecuta las pruebas sobre las versiones web y el otro sobre el que se ejecutaran las pruebas de las aplicaciones móviles. Finalmente se tiene un componente que se encarga de generar los reportes que se generan por cada set de pruebas de todos los escenarios de pruebas definidos anteriormente. Adicionalmente se dispone de un componente para almacenar los reportes que se generen para cada una de las pruebas. También planteamos la necesidad de contar con un servicio de emuladores android basado en la nube para poder realizar las pruebas sobre diferentes tamaños de pantalla y distintas versiones de Android.
 
-![](https://github.com/cataco/automation2020/blob/master/Habitica%20Web%20App%20Navigation-Despliegue.png)
+![](https://github.com/cataco/automation2020/blob/master/Habitica%20Web%20App%20Navigation-Despliegue2.jpg)
 
