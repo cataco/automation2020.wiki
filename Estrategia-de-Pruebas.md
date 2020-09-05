@@ -6,7 +6,7 @@
 2. Tiempo
 3. Cobertura
 4. Pruebas Funcionales o No funcionales
-5. Conexto de uso
+5. Contexto de uso
 
 # Objetivos
 
