@@ -31,3 +31,10 @@ Para conocer las principales a probar por favor ver el listado para cada una de 
 
 # Niveles
 Dado el alcance del curso y el tiempo para implementar las pruebas para cada aplicación el nivel en el que nos enfocaremos será el más alto de la pirámide de automatización, es decir pruebas E2E sobre la UI de cada aplicación bajo pruebas. No está en el alcance de este curso mantener o ejecutar pruebas de unidad, componentes, integración, ni API.
+
+# Técnicas
+Vamos a implementar pruebas automáticas de dichos flujos de E2E, para lo cual debemos soportar pruebas para aplicaciones web y moviles. Por lo tanto estamos planteando una arquitectura de una aplicación capaz de soportar la implementación, ejecución y reportes. Para conocer la arquitectura propuesta para soportar dichas pruebas, por favor ver [Arquitectura de Aplicación de Pruebas Automatizadas](https://github.com/cataco/automation2020/wiki/Sprint-1---Semana-2).
+
+Por ahora, se ha decidido que para las pruebas web se hará uso de Cypress y javascript y esta en análisis el framework para pruebas moviles.
+ 
+La ejecución de dichas pruebas puede ser programada de manera periódica o puede ser lanzada de forma manual.
