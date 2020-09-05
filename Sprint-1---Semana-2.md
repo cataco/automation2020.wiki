@@ -155,6 +155,11 @@ También contamos con un modulo de pruebas el cual contendrá las diferentes cla
 
 ![](https://github.com/cataco/automation2020/blob/master/Componentes.jpg)
 
+Los componentes presentados tienen como objetivo soportar las funcionalidades propuestas para nuestra aplicación de pruebas. Para implementar la funcionalidad de generación de reportes tras la ejecución de las pruebas se hará uso del componente Generador de Reportes. Para Implementar los flujos de prueba E2E de cada una de las aplicaciones, es necesario hacer uso del modulo de pruebas (el cual tendrá los sub módulos necesarios para soportar pruebas web y móviles), y este modulo de pruebas a su vez debe hacer uso de cada uno de los modelos de dominio de cada aplicación bajo pruebas de la siguiente manera:
+* Dominio de Habitica, para soportar las pruebas E2E listadas en el punto de funcionalidades, para la versión web y movil de la app.
+* Dominio de Ghost, para soportar las pruebas E2E listadas en el punto de funcionalidades soportadas para esta aplicación.
+* Dominio de Wikipedia, para soportar las pruebas E2E listadas en el punto de funcionalidades soportadas para esta aplicación.
+
 ## Modelo de Despliegue
 
 La arquitectura de despliegue cuenta con una intancia donde se ejetuca un terminal Android sobre la cual se realiza la instalacion de las aplicaciones mobiles Wikipedia y Habitica. Por otra parte se tiene una intancia donde a traves de contenedores se realiza la instalacion de Ghost y el modulo de pruebas sobre el que se ejecutaran todos los escenarios de pruebas definidos anteriormente. Adicionalmente se dispone de un componente para almacenar los reportes que se generen para cada una de las pruebas
