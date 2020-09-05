@@ -1,5 +1,5 @@
 # Características de la Aplicación
-- Descripcion de app a probar
+- Descripcion de app a probar (arqu, we, movil, nativa, hibrida, reactiva)
 
 # Contexto
 1. Presupuesto
