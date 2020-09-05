@@ -6,9 +6,9 @@ Grupo N° 6<br>
 
 ### Integrantes:
 
-* **Catalina Cordoba
-* **Juan Camilo Cardenas
-* **Elkin Mantilla
-* **Sergio Muñoz
-* **Carlos Daza
+* Catalina Cordoba
+* Juan Camilo Cardenas
+* Elkin Mantilla
+* Sergio Muñoz
+* Carlos Daza
 
