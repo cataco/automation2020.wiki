@@ -21,7 +21,7 @@ Se realiza una reunión para definir una primer propuesta de la arquitectura de 
 
 
 # Semana 4 (31 Agosto - 6 Septiembre)
-Se realiza una reunión del equipo para definir como framework de pruebas e2e en aplicaciones web Cypres y se actualiza modelos de despliegues y componentes antes de la sustentación con el profesor
+Se realiza una reunión del equipo para definir como framework de pruebas e2e en aplicaciones web Cypres y se actualiza modelos de despliegues y componentes antes de la sustentación con el profesor. Se realiza una primera version de estrategia de pruebas
 
 
 
