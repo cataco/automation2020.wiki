@@ -2,20 +2,32 @@
 - Descripcion de app a probar (arqu, we, movil, nativa, hibrida, reactiva)
 
 # Contexto
-1. Presupuesto
-2. Tiempo
-3. Cobertura
-4. Pruebas Funcionales o No funcionales
-5. Contexto de uso
+**1. Tiempo**
+Se cuenta con un tiempo total de 5 Sprints (cada uno de 3 semanas) para proponer la estrategia, reconocer las aplicaciones e iniciar con la implementación y ejecución de las pruebas para cada una de ellas.
+
+**2. Cobertura**
+Se espera lograr una cobertura de pruebas basandonos en las funcionalidades de cada una de las aplicaciones de la siguiente forma:
+* Habitica Web: 30%
+* Habitica Movil: 30%
+* Ghost: 30%
+* Wikipedia: 30%    
+
+**3. Enfoque**
+Dado el tiempo disponible para lograr el objetivo, nos enfocaremos principalmente en pruebas funcionales de cada una de las aplicaciones cubriendo flujos de tipo "Happy Path" como prioridad, sin enfocarnos en este primer alcance en escenarios negativos o de validación de errores.
+
+**4. Contexto de uso**
+* Habitica: esta se usará en un ambiente de producción donde se puede hacer uso de versiones resientes de la misma.
+* Ghost: será usada en un ambiente local de tal forma que se pueda acceder a funcionalidades de gratuita, ya que sus principales flujos son pagos en un ambiente productivo.
+* Wikipedia: esta se usará en un ambiente de producción donde se puede hacer uso de versiones resientes de la misma.
 
 # Objetivos
+* Probar las principales funcionalidades de cada una de las aplicaciones elegidas, de tal forma que se pueda garantizar el correcto funcionamiento de las mismas (al menos para los escenarios cubiertos).
+* Mantener una buena practica de ejecutar regresiones de pruebas de forma periódica de tal forma que se asegure que no se introducen defectos en las versiones que se despliegan de cada aplicación.
+* Hacer eficiente el proceso de ejecución de pruebas y mantener un histórico de resultados de ejecuciones para identificar las versiones mas estables.
 
 # Funcionalidades a Probar
-
-# Técnicas
+Para conocer las principales a probar por favor ver el listado para cada una de las aplicaciones en el siguiente link:
+[Arquitectura Aplicación](https://github.com/cataco/automation2020/wiki/Sprint-1---Semana-2) en la sección "Funcionalidades soportadas".
 
 # Niveles
-
-# Tipos
-
-# Recursos
+Dado el alcance del curso y el tiempo para implementar las pruebas para cada aplicación el nivel en el que nos enfocaremos será el más alto de la pirámide de automatización, es decir pruebas E2E sobre la UI de cada aplicación bajo pruebas. No está en el alcance de este curso mantener o ejecutar pruebas de unidad, componentes, integración, ni API.
