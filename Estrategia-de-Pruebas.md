@@ -1,10 +1,12 @@
 # Contexto
 **1. Tiempo y Presupuesto**
+
 Se cuenta con un tiempo total de 5 Sprints (cada uno de 3 semanas) para proponer la estrategia, reconocer las aplicaciones e iniciar con la implementación y ejecución de las pruebas para cada una de ellas.
 
 El equipo encargado de el proceso de pruebas esta confirmado por 5 ingenieros con una dedicación semanal de 8 horas por persona.
 
 **2. Cobertura**
+
 Se espera lograr una cobertura de pruebas basandonos en las funcionalidades de cada una de las aplicaciones de la siguiente forma:
 * Habitica Web: 30%
 * Habitica Movil: 30%
@@ -12,9 +14,11 @@ Se espera lograr una cobertura de pruebas basandonos en las funcionalidades de c
 * Wikipedia: 30%    
 
 **3. Enfoque**
+
 Dado el tiempo disponible para lograr el objetivo, nos enfocaremos principalmente en pruebas funcionales de cada una de las aplicaciones cubriendo flujos de tipo "Happy Path" como prioridad, sin enfocarnos en este primer alcance en escenarios negativos o de validación de errores.
 
 **4. Contexto de uso**
+
 * Habitica: esta se usará en un ambiente de producción donde se puede hacer uso de versiones resientes de la misma.
 * Ghost: será usada en un ambiente local de tal forma que se pueda acceder a funcionalidades de gratuita, ya que sus principales flujos son pagos en un ambiente productivo.
 * Wikipedia: esta se usará en un ambiente de producción donde se puede hacer uso de versiones resientes de la misma.
