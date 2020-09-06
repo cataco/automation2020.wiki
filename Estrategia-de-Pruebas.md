@@ -15,7 +15,7 @@ Se espera lograr una cobertura de pruebas basandonos en las funcionalidades de c
 
 **3. Enfoque**
 
-Dado el tiempo disponible para lograr el objetivo, nos enfocaremos principalmente en pruebas funcionales de cada una de las aplicaciones cubriendo flujos de tipo "Happy Path" como prioridad, sin enfocarnos en este primer alcance en escenarios negativos o de validación de errores.
+Dado el tiempo disponible para lograr el objetivo, nos enfocaremos principalmente en los flujos principlaes mas relevantes para los usuarios finales de cada aplicación.
 
 **4. Contexto de uso**
 
