@@ -1,9 +1,8 @@
-# Características de la Aplicación
-- Descripcion de app a probar (arqu, we, movil, nativa, hibrida, reactiva)
-
 # Contexto
-**1. Tiempo**
+**1. Tiempo y Presupuesto**
 Se cuenta con un tiempo total de 5 Sprints (cada uno de 3 semanas) para proponer la estrategia, reconocer las aplicaciones e iniciar con la implementación y ejecución de las pruebas para cada una de ellas.
+
+El equipo encargado de el proceso de pruebas esta confirmado por 5 ingenieros con una dedicación semanal de 8 horas por persona.
 
 **2. Cobertura**
 Se espera lograr una cobertura de pruebas basandonos en las funcionalidades de cada una de las aplicaciones de la siguiente forma:
