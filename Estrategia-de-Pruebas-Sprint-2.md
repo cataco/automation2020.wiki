@@ -30,14 +30,14 @@ Dado el tiempo disponible para lograr el objetivo, nos enfocaremos en los flujos
 
 # Funcionalidades a Probar
 Para conocer las principales a probar por favor ver el listado para cada una de las aplicaciones en el siguiente link:
-* **Habitica: **
-- Registro, Login y Logout
-- CRUD de cada tipo de tarea (Habito, Tarea Diaria, Pendientes y Recompensas)
-- CRUD de Party
-- Flujo principal de Retos Publicos
-- Flujo basico de Compras
+* **Habitica:**
+1. Registro, Login y Logout
+2. CRUD de cada tipo de tarea (Habito, Tarea Diaria, Pendientes y Recompensas)
+3. CRUD de Party
+4. Flujo principal de Retos Publicos
+5. Flujo basico de Compras
 
-* **Ghost: **
+* **Ghost:**
 
 # Niveles
 Dado el alcance del curso y el tiempo para implementar las pruebas para cada aplicación el nivel en el que nos enfocaremos será el más alto de la pirámide de automatización, es decir pruebas E2E sobre la UI de cada aplicación bajo pruebas. No está en el alcance de este curso mantener o ejecutar pruebas de unidad, componentes, integración, ni API.
@@ -64,6 +64,8 @@ Por otro lado, contamos con 3 componentes principales para llevar a cabo la ejec
 * Ejecutor Appium: este es un componente que será desplegado como un worker y que a su vez contiene un componente llamado Appium Project, el cual contiene la lógica y configuración necesaria para poder hacer la ejecución del script. Este componente hace uso de otro componente llamado Emulador de dispositivos, el cual aún está por definir con más detalle.
 Vemos que cada uno de estos ejecutores también tiene un componente llamado Runner, el cual se encarga de escuchar una cola en donde se ponen los mensajes con los datos para la ejecución de un script de pruebas, también se encarga de publicar un mensaje en la cola cada vez que se termina la ejecución.
 
+![](https://github.com/cataco/automation2020/blob/master/Habitica%20Web%20App%20Navigation-Componentes.png)
+
 ## Modelo de Despliegue
 A continuación se presenta el diagrama de despliegue de la aplicación, el cual está basado en servicios cloud, y en componentes de docker alojados en distintas máquinas para lograr una mejor optimización de recursos.
 
@@ -73,4 +75,4 @@ Luego se encuentran los servicios cloud donde se tiene nfs para almacenar los ar
 
 En la última instancia se tienen los ejecutores, que son componentes de docker encargados de leer los mensajes de la cola y ejecutar las pruebas que correspondan.
 
-
+![](https://github.com/cataco/automation2020/blob/master/Habitica%20Web%20App%20Navigation-Despliegue.png)
