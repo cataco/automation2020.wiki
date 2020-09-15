@@ -29,8 +29,7 @@ Tomamos el feedback recibido durante la semana anterior para hacer ajustes a la 
 * Código fuente de servicio expuesto para ejecutar pruebas: https://github.com/cataco/automation2020/tree/master/backend
 * Código fuente de worker de Cypress: https://github.com/cataco/automation2020/tree/master/cypress
 * Scripts de pruebas de Habitica Web: https://github.com/cataco/habiticaCypress/tree/master/cypress/integration
-* Script de pruebas de Ghost:
-
+* Script de pruebas de Ghost: https://github.com/cataco/automation2020/tree/master/cypress/cypress/integration/ghost
 
 
 
