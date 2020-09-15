@@ -23,6 +23,13 @@ Se realiza una reunión del equipo para definir como framework de pruebas e2e en
 # Semana 5 (7 Septiembre - 13 Septiembre)
 Tomamos el feedback recibido durante la semana anterior para hacer ajustes a la arquitectura propuesta para la aplicación de ejecución de pruebas y empezamos a trabajar en la implementación de la misma. Por medio de reuniones virtuales logramos proponer ideas para cumplir con los requerimientos de dicha aplicación y distribuir el trabajo, para lograr implementar el servicio web que se expone para hacer uso de nuestra app, implementar el worker para Cypress e implementar las pruebas automáticas con Cypress para Ghost y Habitica. 
 
+## Links importantes
+* La estrategia planteada para el sprint 2: https://github.com/cataco/automation2020/wiki/Estrategia-de-Pruebas-Sprint-2
+* README con instrucciones de ejecución de la aplicación: https://github.com/cataco/automation2020/blob/master/README
+* Código fuente de servicio expuesto para ejecutar pruebas: https://github.com/cataco/automation2020/tree/master/backend
+* Código fuente de worker de Cypress: https://github.com/cataco/automation2020/tree/master/cypress
+* Scripts de pruebas de Habitica Web: https://github.com/cataco/habiticaCypress/tree/master/cypress/integration
+* Script de pruebas de Ghost:
 
 
 
