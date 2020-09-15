@@ -8,9 +8,9 @@ El equipo encargado de el proceso de pruebas esta confirmado por 5 ingenieros co
 **2. Cobertura**
 
 Se espera lograr una cobertura de pruebas basandonos en las funcionalidades de cada una de las aplicaciones de la siguiente forma:
-* Habitica Web: 30%
+* Habitica Web: 20%
 * Habitica Movil: 0% debido a que en este sprint no se inicia con las pruebas moviles.
-* Ghost: 30%
+* Ghost: 20%
 * Wikipedia: 0% debido a que en este sprint no se inicia con las pruebas moviles. 
 
 **3. Enfoque**
