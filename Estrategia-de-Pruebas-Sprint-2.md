@@ -38,6 +38,12 @@ Para conocer las principales a probar por favor ver el listado para cada una de 
 5. Flujo basico de Compras
 
 * **Ghost:**
+1. Crear y elimanar paginas
+2. Crear y eliminar posts
+3. Crear etiquetas
+4. Invitar Stuff
+5. Exportar proyecto desde el laboratorio
+
 
 # Niveles
 Dado el alcance del curso y el tiempo para implementar las pruebas para cada aplicación el nivel en el que nos enfocaremos será el más alto de la pirámide de automatización, es decir pruebas E2E sobre la UI de cada aplicación bajo pruebas. No está en el alcance de este curso mantener o ejecutar pruebas de unidad, componentes, integración, ni API.
