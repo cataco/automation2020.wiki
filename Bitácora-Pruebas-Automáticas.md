@@ -31,5 +31,18 @@ Tomamos el feedback recibido durante la semana anterior para hacer ajustes a la 
 * Scripts de pruebas de Habitica Web: https://github.com/cataco/habiticaCypress/tree/master/cypress/integration
 * Script de pruebas de Ghost: https://github.com/cataco/automation2020/tree/master/cypress/cypress/integration/ghost
 
+# Semana 6 (14 Septiembre - 21 Septiembre)
+Nos reunimos para analizar el alcanza del entregable de esta semana. Decidimos hace implementación de una interfaz gráfica que facilite la lectura de los reportes con los resultados de las ejecuciones con cypress. También analizamos la forma de implementar la lógica en el worker de Cypress para soportar la ejecución de Random Testing.
+
+Adicionalmente, llevamos a cabo una reunion con el profesor y monitor para obtener feedback del avance de la aplicación y planeamos implementar los cambios necesarios para ajustarnos al feedback.
+
+## Links importantes
+* La estrategia planteada para el sprint 2: https://github.com/cataco/automation2020/wiki/Estrategia-de-Pruebas-Sprint-2
+* README con instrucciones de ejecución de la aplicación: https://github.com/cataco/automation2020/blob/master/README
+* Código fuente de servicio expuesto para ejecutar pruebas: https://github.com/cataco/automation2020/tree/master/backend
+* Código fuente de worker de Cypress: https://github.com/cataco/automation2020/tree/master/cypress
+* Scripts de pruebas de Habitica Web: https://github.com/cataco/habiticaCypress/tree/master/cypress/integration
+* Script de pruebas de Ghost: https://github.com/cataco/automation2020/tree/master/cypress/cypress/integration/ghost
+
 
 
