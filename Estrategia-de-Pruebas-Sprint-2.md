@@ -81,4 +81,4 @@ Luego se encuentran los servicios cloud donde se tiene nfs para almacenar los ar
 
 En la última instancia se tienen los ejecutores, que son componentes de docker encargados de leer los mensajes de la cola y ejecutar las pruebas que correspondan.
 
-![](https://github.com/cataco/automation2020/blob/master/Habitica%20Web%20App%20Navigation-Despliegue.png)
+![](https://github.com/cataco/automation2020/blob/master/ghost/Habitica%20Web%20App%20Navigation-Despliegue%20(1).png)
