@@ -17,14 +17,16 @@ Se espera lograr una cobertura de pruebas basandonos en las funcionalidades de c
 
 Dado el tiempo disponible para lograr el objetivo, nos enfocaremos en los flujos principales para usuarios de las aplicación Habitica y Ghost. En la sección de Funcionalidades de este documento se puede ver en detalle los flujos a implementar y ejecutar.
 
+Adicionalmente tendremos cobertura de pruebas random para aplicaciones web, por medio de un monkey de Cypress implementado por nosotros.
+
 **4. Contexto de uso**
 
 * Habitica: esta se usará en un ambiente de producción donde se puede hacer uso de versiones resientes de la misma.
 * Ghost: será usada en un ambiente local de tal forma que se pueda acceder a funcionalidades de gratuita, ya que sus principales flujos son pagos en un ambiente productivo.
 
 # Objetivos
-* Crear una primera versión de una herramienta con la capacidad de ejecutar pruebas con determinado framework (iniciamos con Cypress) y para la aplicación web deseada.
-* Probar las principales funcionalidades de cada una de las aplicaciones web elegidas, de tal forma que se pueda garantizar el correcto funcionamiento de las mismas (al menos para los escenarios cubiertos).
+* Crear una nueva versión de la herramienta con la capacidad de ejecutar pruebas E2E con determinado framework (iniciamos con Cypress) y para la aplicación web deseada.
+* Crear una nueva versión de la herramienta con la capacidad de ejecutar pruebas random (iniciamos con Cypress) y para la aplicación web deseada.
 * Mantener una buena practica de ejecutar regresiones de pruebas de forma periódica de tal forma que se asegure que no se introducen defectos en las versiones que se despliegan de cada aplicación.
 * Hacer eficiente el proceso de ejecución de pruebas y mantener un histórico de resultados de ejecuciones para identificar las versiones mas estables.
 
@@ -44,6 +46,8 @@ Para conocer las principales a probar por favor ver el listado para cada una de 
 4. Invitar Stuff
 5. Exportar proyecto desde el laboratorio
 
+* **Random Testing:**
+Esta funcionalidad de nuestra herramienta permite que se ejecuten pasos de forma aleatoria (tales como click en un link o boton, escribir en un input o seleccionar un elemento de una lista) para aplicaciones web.
 
 # Niveles
 Dado el alcance del curso y el tiempo para implementar las pruebas para cada aplicación el nivel en el que nos enfocaremos será el más alto de la pirámide de automatización, es decir pruebas E2E sobre la UI de cada aplicación bajo pruebas. No está en el alcance de este curso mantener o ejecutar pruebas de unidad, componentes, integración, ni API.
