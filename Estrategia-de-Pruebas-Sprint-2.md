@@ -47,6 +47,7 @@ Para conocer las principales a probar por favor ver el listado para cada una de 
 5. Exportar proyecto desde el laboratorio
 
 * **Random Testing:**
+
 Esta funcionalidad de nuestra herramienta permite que se ejecuten pasos de forma aleatoria (tales como click en un link o boton, escribir en un input o seleccionar un elemento de una lista) para aplicaciones web.
 
 # Niveles
@@ -56,6 +57,8 @@ Dado el alcance del curso y el tiempo para implementar las pruebas para cada apl
 Vamos a implementar pruebas automáticas de dichos flujos de E2E, para lo cual debemos soportar pruebas para aplicaciones web y moviles. Por lo tanto estamos planteando una arquitectura de una aplicación capaz de soportar la implementación, ejecución y reportes. 
 
 Nuestra aplicación de ejecución de pruebas en su version inicial soportar Cypress para ejecutar pruebas sobre aplicación web, pero en el futuro se extenderá para incluir otros frameworks como Puppeteer.
+
+Otra técnica que usaremos a nivel de UI para aplicaciones web es random testing, con el objetivo de poder identificar si la aplicacion puede llegar a fallar tras cierta secuencia de eventos aleatorios.
  
 # Arquitectura de Aplicación de Ejecución de Pruebas
 
