@@ -65,6 +65,7 @@ Otra técnica que usaremos a nivel de UI para aplicaciones web es random testing
 ## Funcionalidades Soportadas para Sprint 2
 * Ejecutar pruebas para aplicaciones web haciendo uso de Cypress, recibiendo el script con la implementación de las pruebas. 
 * Almacenar resultados de cada ejecución y permitir consultar el historial de ejecuciones y reportes.
+* Ejecutar pruebas random para aplicaciones web.
 
 ## Modelo de Componentes
 
