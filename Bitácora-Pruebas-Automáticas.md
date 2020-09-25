@@ -44,5 +44,18 @@ Adicionalmente, llevamos a cabo una reunion con el profesor y monitor para obten
 * Scripts de pruebas de Habitica Web: https://github.com/cataco/habiticaCypress/tree/master/cypress/integration
 * Script de pruebas de Ghost: https://github.com/cataco/automation2020/tree/master/cypress/cypress/integration/ghost
 
+# Semana 7 (22 Septiembre - 25 Septiembre)
+En la semana anterior, H=hicimos una reunion virtual con el monitor y profesor quienes nos dieron feedback y nuevas ideas para aplicar cambios en nuestra aplicación de pruebas. Posteriormente, llevamos a cabo dos reuniones virtuales, la primera para organizar la forma de trabajo con el entregable de la semana aplicando el feedback recibido y la segunda para unir y revisar los avances de cada integrante.
+
+El principal enfoque del trabajo de la semana fué mejorar el modelo de registro de ejecuciones, mejorar la UI para llevar a cabo ejecuciones y ver resultados e implementar pruebas E2E aplicando BDD con cypress y cucumber para Habitica y Ghost.
+
+## Links importantes
+* La estrategia planteada para el sprint 2: https://github.com/cataco/automation2020/wiki/Estrategia-de-Pruebas-Sprint-2
+* README con instrucciones de ejecución de la aplicación: https://github.com/cataco/automation2020/blob/master/README
+* Código fuente de servicio expuesto para ejecutar pruebas: https://github.com/cataco/automation2020/tree/master/backend
+* Código fuente de worker de Cypress: https://github.com/cataco/automation2020/tree/master/cypress
+* Scripts de pruebas de Habitica Web: https://github.com/cataco/habiticaCypress/tree/master/cypress/integration
+* Script de pruebas de Ghost: https://github.com/cataco/automation2020/tree/master/cypress/cypress/integration/ghost
+
 
 
