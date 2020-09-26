@@ -22,5 +22,9 @@ Demos (videos subidos a padlet)
 
 
 # Defectos encontrados
+## Habitica
 En Habitica encontramos 3 defectos en los flujos cubiertos:
 ![](https://github.com/cataco/automation2020/blob/master/habiticabugs.png)
+
+## Ghost
+Durante el proceso de automatización de pruebas de Ghost, encontramos un inconveniente con Cypress y Ghost al momento de crear elementos en la aplicación ya que al ingresar el titulo, se quedaba recargando la página (desde la ejecución con cypress). Intentamos varias estrategias para evitar ese problema pero no fué posible darle solución, por esta razón tuvimos restricciones en la implementación de flujos E2E para esta aplicación web.
