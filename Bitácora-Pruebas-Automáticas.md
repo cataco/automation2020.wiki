@@ -62,3 +62,5 @@ Como resultado del trabajo de la semana, tenemos los siguientes componentes:
 * Script de pruebas de Ghost: https://github.com/cataco/automation2020/tree/master/cypress/cypress/integration/ghost
 4. Demos (videos subidos a padlet)
 5. Defectos encontrados:
+En Habitica encontramos 3 defectos en los flujos cubiertos:
+* 
