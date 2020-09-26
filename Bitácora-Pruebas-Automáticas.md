@@ -63,4 +63,4 @@ Como resultado del trabajo de la semana, tenemos los siguientes componentes:
 4. Demos (videos subidos a padlet)
 5. Defectos encontrados:
 En Habitica encontramos 3 defectos en los flujos cubiertos:
-https://github.com/cataco/automation2020/blob/master/habiticabugs.png
+![](https://github.com/cataco/automation2020/blob/master/habiticabugs.png)
