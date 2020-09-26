@@ -53,19 +53,19 @@ Para conocer las principales a probar por favor ver el listado para cada una de 
 
 Esta funcionalidad de nuestra herramienta permite que se ejecuten pasos de forma aleatoria (tales como click en un link o boton, escribir en un input o seleccionar un elemento de una lista) para aplicaciones web.
 
-# Niveles
+# 4. Niveles
 Dado el alcance del curso y el tiempo para implementar las pruebas para cada aplicación el nivel en el que nos enfocaremos será el más alto de la pirámide de automatización, es decir pruebas de integración tipo E2E sobre la UI de cada aplicación bajo pruebas. No está en el alcance de este curso mantener o ejecutar pruebas de unidad, componentes, integración, ni API.
 
 También incluiremos pruebas de aceptación gracias al uso de BDD para escribir especificaciones a probar para diferente funcionalidades.
 
-# Técnicas
+# 5. Técnicas
 Vamos a implementar pruebas automáticas de dichos flujos de E2E, para lo cual debemos soportar pruebas para aplicaciones web y móviles. Por lo tanto estamos planteando una arquitectura de una aplicación capaz de soportar la implementación, ejecución y reportes. 
 
 Nuestra aplicación de ejecución de pruebas en su version inicial soportar Cypress para ejecutar pruebas sobre aplicación web, pero en el futuro se extenderá para incluir otros frameworks como Puppeteer.
 
 Otras técnicas que usaremos a nivel de UI para aplicaciones web es random testing, con el objetivo de poder identificar si la aplicación puede llegar a fallar tras cierta secuencia de eventos aleatorios y la ejecución de pruebas funcionales sobre la UI para scripts escritos usando BDT.
  
-# 4. Arquitectura de Aplicación de Ejecución de Pruebas
+# 6. Arquitectura de Aplicación de Ejecución de Pruebas
 
 ## Funcionalidades Soportadas para Sprint 2
 * Ejecutar pruebas E2E para aplicaciones web haciendo uso de Cypress, recibiendo el script con la implementación de las pruebas. 
