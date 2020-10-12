@@ -39,8 +39,8 @@ Para conocer las principales a probar por favor ver el listado para cada una de 
 4. Flujo principal de Retos Publicos
 
 * **Wikipedia Movil:**
-1. Login
-2. TODO
+1. Login y opción de editar
+2. Búsqueda (incluyendo cambio de idioma, navegación y nuevas búsquedas)
 
 * **VRT:**
 
