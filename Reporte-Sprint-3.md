@@ -26,3 +26,4 @@ Demos (videos subidos a padlet)
 ## Habitica Movil
 En Habitica movil encontramos 3 defectos en los flujos cubiertos:
 
+![](https://github.com/cataco/automation2020/blob/master/bugshabiticamovil.png)
