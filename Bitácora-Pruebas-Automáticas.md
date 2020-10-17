@@ -51,3 +51,6 @@ El principal enfoque del trabajo de la semana fué mejorar el modelo de registro
 
 # Semanas 8 y 9 (26 Septiembre - 11 Octubre)
 En estas semanas creamos una estrategia de pruebas para cubrir y soportar la ejecución de pruebas automáticas para aplicaciones moviles y para implementar pruebas criticas para Habitica y Wikipedia. Llevamos a cabo sesiones virtuales con el equipo para ponernos de acuerdo en la estrategia y distribución del trabajo.
+
+# Semanas 10 (12 Octubre - 18 Octubre)
+Esta semana nos enfocamos en implementar la estrategia de pruebas, aplicando VRT y generación automática de datos en los diversos scripts existentes para Habitica (web y movil), Ghost y Wikipedia. Llevamos a cabo llamadas virtuales, asl igual que una reunion con el profesor para revisar los requerimientos.
