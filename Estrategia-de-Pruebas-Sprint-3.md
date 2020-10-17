@@ -14,7 +14,7 @@ La distribución del trabajo es la siguiente:
 
 Dado el tiempo disponible para lograr el objetivo, nos enfocaremos en los flujos principales para usuarios de las aplicaciones wev Habitica y Wikipedia. En la sección de Funcionalidades de este documento se puede ver en detalle los flujos a implementar y ejecutar.
 
-Adicionalmente agregamos las opción de Visual Regression Testing para aplicaciones web como Habitica y Ghost.
+También se hará uso de herramientas de generación automática de datos para extender los scripts de pruebas ya implementados. Adicionalmente agregamos las opción de Visual Regression Testing para aplicaciones web como Habitica y Ghost.
 
 **3. Contexto de uso**
 
@@ -24,10 +24,10 @@ Adicionalmente agregamos las opción de Visual Regression Testing para aplicacio
 * Ghost: web - será usada en un ambiente local de tal forma que se pueda acceder a funcionalidades de gratuita, ya que sus principales flujos son pagos en un ambiente productivo.
 
 # 2. Objetivos
-* Mejorar la la herramienta para que la ejecución de las pruebas E2E en aplicaicones web sea mas amigable con el usuario final y sean almacenadas con toda la información correspondiente.
+* Mejorar la la herramienta para que la ejecución de las pruebas E2E en aplicaciones web sea mas amigable con el usuario final y sean almacenadas con toda la información correspondiente.
 * Mantener la capacidad de ejecutar pruebas random para soportar aplicaciones web.
 * Implementar una nueva funcionalidad para soportar la ejecución de pruebas basadas en VRT.
-* Mantener una buena practica de ejecutar regresiones de pruebas de forma periódica de tal forma que se asegure que no se introducen defectos en las versiones que se despliegan de cada aplicación.
+* Hacer tests automatizados mas dinámicos con el uso de herramientas de generación automática de datos.
 * Hacer eficiente el proceso de ejecución de pruebas y mantener un histórico de resultados de ejecuciones para identificar las versiones mas estables.
 
 # 3. Funcionalidades a Probar
@@ -52,13 +52,13 @@ Dado el alcance del curso y el tiempo para implementar las pruebas para cada apl
 # 5. Técnicas
 Vamos a implementar pruebas automáticas de dichos flujos de E2E, para lo cual debemos soportar pruebas para aplicaciones web y móviles. Por lo tanto estamos planteando una arquitectura de una aplicación capaz de soportar la implementación, ejecución y reportes. 
 
-Otras técnicas que usaremos a nivel de UI para aplicaciones web es random testing para web y moviles.
+Otras técnicas que usaremos a nivel de UI para aplicaciones web es random testing para web y móviles. También Mockaroo para generar datos para las pruebas móviles y Faker.js para generar datos automáticamente para las pruebas web.
 
 Durante este sprint incluimos la tecnica de VRT usando resembleJS.
  
 # 6. Arquitectura de Aplicación de Ejecución de Pruebas
 
-## Funcionalidades Soportadas para Sprint 2
+## Funcionalidades Soportadas para Sprint 3
 * Ejecutar pruebas E2E para aplicaciones móviles haciendo uso de Appium, recibiendo el script con la implementación de las pruebas. 
 * Almacenar resultados de cada ejecución y permitir consultar el historial de ejecuciones y reportes.
 * Ejecutar pruebas random para aplicaciones móviles.
