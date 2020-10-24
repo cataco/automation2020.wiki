@@ -55,5 +55,5 @@ En estas semanas creamos una estrategia de pruebas para cubrir y soportar la eje
 # Semanas 10 (12 Octubre - 18 Octubre)
 Esta semana nos enfocamos en implementar la estrategia de pruebas, aplicando VRT y generación automática de datos en los diversos scripts existentes para Habitica (web y movil), Ghost y Wikipedia. Llevamos a cabo llamadas virtuales, asl igual que una reunion con el profesor para revisar los requerimientos.
 
-# Semanas 10 (19 Octubre - 24 Octubre)
+# Semanas 11 (19 Octubre - 24 Octubre)
 Nos enfocamos en ajustar la aplicación de tal forma que soportemos las funcionalidades esperadas para el sprint. Principalmente trabajamos en solucionar problemas asociados a la ejecución de pruebas moviles y la implementación de VRT. Adicionalmente, nos reunimos de manera virtual para sincronizar el trabajo del equipo.
