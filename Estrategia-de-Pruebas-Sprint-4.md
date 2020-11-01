@@ -12,7 +12,9 @@ La distribución del trabajo es la siguiente:
 
 **2. Enfoque**
 
-TODO
+El enfoque inicial será hacer los ajustes necesarios en la aplicación creada para la ejecución de pruebas de tal manera que podamos aplicar el feedback recibido.
+
+Posteriormente, dejaremos de trabajar en la herramienta para enfocarnos en el diseño y ejecución de pruebas de usabilidad, experiencia de usuario y performance testing.
 
 **3. Contexto de uso**
 
@@ -22,11 +24,10 @@ TODO
 * Ghost: web - será usada en un ambiente local de tal forma que se pueda acceder a funcionalidades de gratuita, ya que sus principales flujos son pagos en un ambiente productivo.
 
 # 2. Objetivos
-* Mejorar la la herramienta para que la ejecución de las pruebas E2E en aplicaciones web sea mas amigable con el usuario final y sean almacenadas con toda la información correspondiente.
-* Mantener la capacidad de ejecutar pruebas random para soportar aplicaciones web.
-* Implementar una nueva funcionalidad para soportar la ejecución de pruebas basadas en VRT.
-* Hacer tests automatizados mas dinámicos con el uso de herramientas de generación automática de datos.
-* Hacer eficiente el proceso de ejecución de pruebas y mantener un histórico de resultados de ejecuciones para identificar las versiones mas estables.
+* Mejorar la la herramienta para que la ejecución de las diferente pruebas soportadas cumpla con los requerimientos definidos y podamos contar con una versión mas estable de la misma.
+* Diseñar e implementar pruebas de usabilidad para las aplicaciones web y moviles.
+* Diseñar e implementar pruebas de experiencia de usuario para las aplicaciones web y moviles.
+* Diseñar e implementar performance testing sobre las aplicaciones web y moviles.
 
 # 3. Funcionalidades a Probar
 Para conocer las principales a probar por favor ver el listado para cada una de las aplicaciones en el siguiente link:
