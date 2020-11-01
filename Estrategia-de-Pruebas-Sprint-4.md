@@ -31,15 +31,20 @@ Posteriormente, dejaremos de trabajar en la herramienta para enfocarnos en el di
 
 # 3. Funcionalidades a Probar
 Para conocer las principales a probar por favor ver el listado para cada una de las aplicaciones en el siguiente link:
-* **Habitica Movil:**
-1. Login 
-2. CRUD de Habito 
-3. CRUD de Tarea Diaria
-4. Flujo principal de Retos Publicos
+* **Habitica Movil y Web:**
+1. Usabilidad
+2. Experiencia de usuario
+3. Performance
+
+* **Ghost Web:**
+1. Usabilidad
+2. Experiencia de usuario
+3. Performance
 
 * **Wikipedia Movil:**
-1. Login y opción de editar
-2. Búsqueda (incluyendo cambio de idioma, navegación y nuevas búsquedas)
+1. Usabilidad
+2. Experiencia de usuario
+3. Performance
 
 * **VRT:**
 
@@ -49,12 +54,12 @@ Esta funcionalidad de nuestra herramienta permite que se ejecuten pruebas y se t
 Dado el alcance del curso y el tiempo para implementar las pruebas para cada aplicación el nivel en el que nos enfocaremos será el más alto de la pirámide de automatización, es decir pruebas de integración tipo E2E sobre la UI de cada aplicación bajo pruebas. No está en el alcance de este curso mantener o ejecutar pruebas de unidad, componentes, integración, ni API.
 
 # 5. Técnicas
-Para este srpint vamos a mejorar la implementación con la tecnica de VRT usando resembleJS.
-TODO
+Para este srpint vamos a mejorar la implementación con la técnica de VRT usando resembleJS. Adicionalmente trabajaremos con técnicas para otros tipos de pruebas como usabilidad, performance y experiencia de usuario.
  
 # 6. Arquitectura de Aplicación de Ejecución de Pruebas
 
-## Funcionalidades Soportadas para Sprint 3
+## Funcionalidades Soportadas para Sprint 4
+Mantendremos las funcionalidades implementadas en los sprint anteriores:
 * Ejecutar pruebas E2E para aplicaciones móviles haciendo uso de Appium, recibiendo el script con la implementación de las pruebas. 
 * Almacenar resultados de cada ejecución y permitir consultar el historial de ejecuciones y reportes.
 * Ejecutar pruebas random para aplicaciones móviles.
