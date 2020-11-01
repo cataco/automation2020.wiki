@@ -49,11 +49,8 @@ Esta funcionalidad de nuestra herramienta permite que se ejecuten pruebas y se t
 Dado el alcance del curso y el tiempo para implementar las pruebas para cada aplicación el nivel en el que nos enfocaremos será el más alto de la pirámide de automatización, es decir pruebas de integración tipo E2E sobre la UI de cada aplicación bajo pruebas. No está en el alcance de este curso mantener o ejecutar pruebas de unidad, componentes, integración, ni API.
 
 # 5. Técnicas
-Vamos a implementar pruebas automáticas de dichos flujos de E2E, para lo cual debemos soportar pruebas para aplicaciones web y móviles. Por lo tanto estamos planteando una arquitectura de una aplicación capaz de soportar la implementación, ejecución y reportes. 
-
-Otras técnicas que usaremos a nivel de UI para aplicaciones web es random testing para web y móviles. También Mockaroo para generar datos para las pruebas móviles y Faker.js para generar datos automáticamente para las pruebas web.
-
-Durante este sprint incluimos la tecnica de VRT usando resembleJS.
+Para este srpint vamos a mejorar la implementación con la tecnica de VRT usando resembleJS.
+TODO
  
 # 6. Arquitectura de Aplicación de Ejecución de Pruebas
 
