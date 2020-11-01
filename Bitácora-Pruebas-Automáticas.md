@@ -57,3 +57,6 @@ Esta semana nos enfocamos en implementar la estrategia de pruebas, aplicando VRT
 
 # Semanas 11 (19 Octubre - 24 Octubre)
 Nos enfocamos en ajustar la aplicación de tal forma que soportemos las funcionalidades esperadas para el sprint. Principalmente trabajamos en solucionar problemas asociados a la ejecución de pruebas moviles y la implementación de VRT. Adicionalmente, nos reunimos de manera virtual para sincronizar el trabajo del equipo.
+
+# Semanas 11 (24 Octubre - 01 Noviembre)
+Nos enfocamos en ajustar la aplicación de tal forma que apliquemos loas ajustes asociados al feedback recibido durante el sprint 3. Nos reunimos de forma virtual para definir la estrategia de pruebas del sprint y distribuir el trabajo de la primera semana del mismo.
