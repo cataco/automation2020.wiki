@@ -1,7 +1,7 @@
 # 1. Contexto
 **1. Tiempo y Presupuesto**
 
-Se cuenta con un tiempo total de 1 Sprints de 3 semanas para iniciar con la implementación y ejecución de las pruebas con nuestra herramienta de ejecución.
+Se cuenta con un tiempo total de 1 Sprint de 3 semanas para iniciar con la implementación y ejecución de las pruebas con nuestra herramienta de ejecución.
 
 El equipo encargado de el proceso de pruebas esta confirmado por 5 ingenieros con una dedicación semanal de 8 horas por persona.
 
