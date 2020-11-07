@@ -25,6 +25,7 @@ Posteriormente, dejaremos de trabajar en la herramienta para enfocarnos en el di
 
 # 2. Objetivos
 * Mejorar la la herramienta para que la ejecución de las diferente pruebas soportadas cumpla con los requerimientos definidos y podamos contar con una versión mas estable de la misma.
+* Extender la herramienta para que soporte la ejecución de pruebas de mutación.
 * Diseñar e implementar pruebas de usabilidad para las aplicaciones web y moviles.
 * Diseñar e implementar pruebas de experiencia de usuario para las aplicaciones web y moviles.
 * Diseñar e implementar performance testing sobre las aplicaciones web y moviles.
@@ -54,7 +55,9 @@ Esta funcionalidad de nuestra herramienta permite que se ejecuten pruebas y se t
 Dado el alcance del curso y el tiempo para implementar las pruebas para cada aplicación el nivel en el que nos enfocaremos será el más alto de la pirámide de automatización, es decir pruebas de integración tipo E2E sobre la UI de cada aplicación bajo pruebas. No está en el alcance de este curso mantener o ejecutar pruebas de unidad, componentes, integración, ni API.
 
 # 5. Técnicas
-Para este srpint vamos a mejorar la implementación con la técnica de VRT usando resembleJS. Adicionalmente trabajaremos con técnicas para otros tipos de pruebas como usabilidad, performance y experiencia de usuario.
+Para este srpint vamos a mejorar la implementación con la técnica de VRT usando resembleJS. También se extenderá la herramienta para que soporte la ejecución de pruebas de mutación. 
+
+Adicionalmente trabajaremos con técnicas para otros tipos de pruebas como usabilidad, performance y experiencia de usuario.
  
 # 6. Arquitectura de Aplicación de Ejecución de Pruebas
 
@@ -64,6 +67,7 @@ Mantendremos las funcionalidades implementadas en los sprint anteriores:
 * Almacenar resultados de cada ejecución y permitir consultar el historial de ejecuciones y reportes.
 * Ejecutar pruebas random para aplicaciones móviles.
 * Ejecutar scripts de VRT y mostrar resultados a usuario final.
+* Ejecutar pruebas de mutación.
 
 ## Modelo de Componentes
 
