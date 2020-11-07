@@ -61,5 +61,5 @@ Nos enfocamos en ajustar la aplicación de tal forma que soportemos las funciona
 # Semanas 11 (24 Octubre - 01 Noviembre)
 Nos enfocamos en ajustar la aplicación de tal forma que apliquemos loas ajustes asociados al feedback recibido durante el sprint 3. Nos reunimos de forma virtual para definir la estrategia de pruebas del sprint y distribuir el trabajo de la primera semana del mismo.
 
-# Semanas 11 (02 Noviembre - 09 Noviembre)
+# Semanas 12 (02 Noviembre - 09 Noviembre)
 Nos reunimos de forma virtual para revisar el avance de los acuerdos anteriores y distribuir el trabajo necesario para soportar la ejecución de pruebas de mutación. Adicionalmente ajustamos la estrategia de pruebas al aclarar el alcance del trabajo de la semana.
