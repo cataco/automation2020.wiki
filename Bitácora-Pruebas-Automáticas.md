@@ -63,3 +63,8 @@ Nos enfocamos en ajustar la aplicación de tal forma que apliquemos loas ajustes
 
 # Semanas 12 (02 Noviembre - 09 Noviembre)
 Nos reunimos de forma virtual para revisar el avance de los acuerdos anteriores y distribuir el trabajo necesario para soportar la ejecución de pruebas de mutación. Adicionalmente ajustamos la estrategia de pruebas al aclarar el alcance del trabajo de la semana.
+
+# Semanas 13 (10 Noviembre - 14 Noviembre)
+Nos reunimos de forma virtual para revisar el avance de los acuerdos anteriores y tratar de buscar alternativas para los inconvenientes con los mutantes. Preparamos la entrega del sprint 4.
+
+
