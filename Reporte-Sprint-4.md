@@ -23,7 +23,7 @@ Demos (videos subidos a padlet)
 
 
 # Defectos encontrados
-## Habitica Movil
-En Habitica movil encontramos 3 defectos en los flujos cubiertos:
+No encontramos defectos adicionales a los encontrados es los sprint anteriores.
 
-![](https://github.com/cataco/automation2020/blob/master/bugshabiticamovil.png)
+# Inconvenientes
+Fue compleja la generación de los apk con los mutantes usando MDROID ya que todos los mutantes generados no compilaban de acuerdo al reporte .csv generado por esta herramienta. Intentamos hasta con 1000 mutantes pero no fue posible para ninguno generar un apk sobre el que se pudieran correr las pruebas.
