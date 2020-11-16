@@ -8,7 +8,9 @@ El equipo encargado de el proceso de pruebas esta confirmado por 5 ingenieros co
 Vamos a trabajar las semanas del sprint de la siguiente forma:
 
 **Semana 1**: Habitica Web y Movil
+
 **Semana 2**: Wikipedia Movil
+
 **Semana 3**: Ghost
 
 **2. Enfoque**
