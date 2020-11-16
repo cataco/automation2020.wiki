@@ -63,4 +63,7 @@ Dado el alcance del curso y el tiempo para implementar las pruebas para cada apl
 * Monkey para moviles.
 * VRT.
 * Lighthouse para aplicaciones web.
+
+# Reporte de Bugs
+Usaremos un [documento compartido](https://docs.google.com/spreadsheets/d/10Iu2ZBWTbFrWBRDgWl4ohcaa06SNwMQy_eFdFXOPZ50/edit?usp=sharing)para documentar los bugs encontrados para cada aplicación. 
  
