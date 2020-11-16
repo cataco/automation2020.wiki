@@ -52,6 +52,7 @@ Dado el alcance del curso y el tiempo para implementar las pruebas para cada apl
 * Flujos E2E no cubiertos por las pruebas automáticas, incluyendo escenarios negativos y positivos.
 * Pruebas de Contexto (Solo para móviles).
 * Pruebas de internacionalización.
+* Cross-device para validar sincronización de Habitca web y movil.
 
 ## Pruebas Automáticas para aplicaciones web y móviles
 * Flujos E2E de los principales features para cada aplicación. Nos apoyaremos en herramientas de generación de datos para considerar diferentes escenarios positivos y negativos.
@@ -59,4 +60,5 @@ Dado el alcance del curso y el tiempo para implementar las pruebas para cada apl
 * Random testing para aplicaciones web.
 * Monkey para moviles.
 * VRT.
+* Lighthouse para aplicaciones web.
  
