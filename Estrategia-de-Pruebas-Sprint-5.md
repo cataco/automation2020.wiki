@@ -45,7 +45,10 @@ Para conocer las principales a probar por favor ver el listado para cada una de 
 5. Exportar proyecto desde el laboratorio
 
 * **Wikipedia Movil:**
-TODO
+1. Busqueda de articulos
+2. Guardar articulos
+3. Ajustar tamaño de las letras
+4. Cambio de tema de la aplicación
 
 
 # 4. Niveles
