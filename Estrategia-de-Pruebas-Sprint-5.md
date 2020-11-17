@@ -38,7 +38,11 @@ Para conocer las principales a probar por favor ver el listado para cada una de 
 4. Flujos positivos y negativos de Shop.
 
 * **Ghost Web:**
-TODO
+1. Crear y elimanar paginas
+2. Crear y eliminar posts
+3. Crear etiquetas
+4. Invitar Stuff
+5. Exportar proyecto desde el laboratorio
 
 * **Wikipedia Movil:**
 TODO
