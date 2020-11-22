@@ -7,46 +7,46 @@ El equipo encargado de el proceso de pruebas esta confirmado por 5 ingenieros co
 
 Vamos a trabajar las semanas del sprint de la siguiente forma:
 
-**Semana 1**: Habitica Web y Movil
+**Semana 1**: Habitica Web y Móvil. 2 Personas se dedican a Habitica Web y 3 personas a Habitica Móvil.
 
-**Semana 2**: Wikipedia Movil
+**Semana 2**: Wikipedia Móvil
 
 **Semana 3**: Ghost
 
 **2. Enfoque**
 
-Para este sprint vamos a enfocarnos en encontrar entre 30 - 40 bugs para cada una de las aplicaciones web y moviles.
+Para este sprint vamos a enfocarnos en encontrar entre 30 - 40 bugs para cada una de las aplicaciones web y móviles.
 
 **3. Contexto de uso**
 
-* Habitica: web y movil - esta se usará en un ambiente de producción donde se puede hacer uso de versiones resientes de la misma.
-* Wikipedia: movil - esta se usará en un ambiente de producción donde se puede hacer uso de versiones resientes de la misma.
+* Habitica: web y Móvil - esta se usará en un ambiente de producción donde se puede hacer uso de versiones resientes de la misma.
+* Wikipedia: Móvil - esta se usará en un ambiente de producción donde se puede hacer uso de versiones resientes de la misma.
 * Ghost: web - será usada en un ambiente local de tal forma que se pueda acceder a funcionalidades de gratuita, ya que sus principales flujos son pagos en un ambiente productivo.
 
 # 2. Objetivos
 
-* Encontrar la mayor cantidad de defectos posibles en Habitica Web y Movil.
+* Encontrar la mayor cantidad de defectos posibles en Habitica Web y Móvil.
 * Encontrar la mayor cantidad de defectos posibles para Wikipedia.
 * Encontrar la mayor cantidad de defectos posible para Ghost.
 
 # 3. Funcionalidades a Probar
 Para conocer las principales a probar por favor ver el listado para cada una de las aplicaciones en el siguiente link:
-* **Habitica Movil y Web:**
+* **Habitica Móvil y Web:**
 1. Flujos positivos y negativos de Login y registro
 2. Todos los flujos asociados con todos los tipos de tareas.
 3. Flujos positivos y negativos de retos y Party.
 4. Flujos positivos y negativos de Shop.
 
 * **Ghost Web:**
-1. Crear y elimanar paginas
+1. Crear y eliminar paginas
 2. Crear y eliminar posts
 3. Crear etiquetas
 4. Invitar Stuff
 5. Exportar proyecto desde el laboratorio
 
 * **Wikipedia Movil:**
-1. Busqueda de articulos
-2. Guardar articulos
+1. Busqueda de artículos
+2. Guardar artículos
 3. Ajustar tamaño de las letras
 4. Cambio de tema de la aplicación
 
@@ -61,13 +61,14 @@ Dado el alcance del curso y el tiempo para implementar las pruebas para cada apl
 * Flujos E2E no cubiertos por las pruebas automáticas, incluyendo escenarios negativos y positivos.
 * Pruebas de Contexto (Solo para móviles).
 * Pruebas de internacionalización.
-* Cross-device para validar sincronización de Habitca web y movil.
+* Cross-device para validar sincronización de Habitca web y móvil.
+* Paralas móviles pruebas de rotación de pantalla y de instalación.
 
 ## Pruebas Automáticas para aplicaciones web y móviles
 * Flujos E2E de los principales features para cada aplicación. Nos apoyaremos en herramientas de generación de datos para considerar diferentes escenarios positivos y negativos.
 * Pruebas de Accesibilidad.
 * Random testing para aplicaciones web.
-* Monkey para moviles.
+* Monkey para móviles.
 * VRT.
 * Lighthouse para aplicaciones web.
 
