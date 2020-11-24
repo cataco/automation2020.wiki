@@ -79,5 +79,11 @@ Dado el alcance del curso y el tiempo para implementar las pruebas para cada apl
 
 # 6. Reporte de Bugs
 Iniciamos con un [documento compartido](https://docs.google.com/spreadsheets/d/10Iu2ZBWTbFrWBRDgWl4ohcaa06SNwMQy_eFdFXOPZ50/edit?usp=sharing) para documentar los bugs encontrados para cada aplicación. Pero vamos a pasarnos a reportar bug en GitHub-issues. Para identificar los bugs vamos a usar los siguientes tags:
-habitica-web
+* habitica-web
+* habitica-movil
+* wikipedia
+* ghost
+* test-automatico: para identificar que se detectó con test automáticos.
+* manual: para identificar que se detectó con test manuales.
+
  
