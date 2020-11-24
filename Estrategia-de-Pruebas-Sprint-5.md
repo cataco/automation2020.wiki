@@ -14,7 +14,11 @@ Vamos a trabajar las semanas del sprint de la siguiente forma:
 * Ejecución de Flujos E2E y Monkey: Carlos
 * Ejecución de VRT: Camilo
 * Pruebas de Aceptación: Camilo
-* Flujos manuales: Todos los integrantes
+* Flujos manuales: Todos los integrantes, distribuido de la siguiente manera:
+** Pruebas funcionales: Elkin, Catalina
+** Intrenacionalización: Carlos
+** Cross-devide: Sergio
+** Contexto: Camilo
 
 **Semana 3**: Ghost
 
