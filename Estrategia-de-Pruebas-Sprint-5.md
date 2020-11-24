@@ -78,5 +78,6 @@ Dado el alcance del curso y el tiempo para implementar las pruebas para cada apl
 * Lighthouse para aplicaciones web.
 
 # 6. Reporte de Bugs
-Usaremos un [documento compartido](https://docs.google.com/spreadsheets/d/10Iu2ZBWTbFrWBRDgWl4ohcaa06SNwMQy_eFdFXOPZ50/edit?usp=sharing) para documentar los bugs encontrados para cada aplicación. 
+Iniciamos con un [documento compartido](https://docs.google.com/spreadsheets/d/10Iu2ZBWTbFrWBRDgWl4ohcaa06SNwMQy_eFdFXOPZ50/edit?usp=sharing) para documentar los bugs encontrados para cada aplicación. Pero vamos a pasarnos a reportar bug en GitHub-issues. Para identificar los bugs vamos a usar los siguientes tags:
+habitica-web
  
