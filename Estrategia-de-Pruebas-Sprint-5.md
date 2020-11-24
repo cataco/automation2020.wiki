@@ -15,10 +15,10 @@ Vamos a trabajar las semanas del sprint de la siguiente forma:
 * Ejecución de VRT: Camilo
 * Pruebas de Aceptación: Camilo
 * Flujos manuales: Todos los integrantes, distribuido de la siguiente manera:
-** Pruebas funcionales: Elkin, Catalina
-** Intrenacionalización: Carlos
-** Cross-devide: Sergio
-** Contexto: Camilo
+1. Pruebas funcionales: Elkin, Catalina
+2. Internacionalización: Carlos
+3. Cross-devide: Sergio
+4. Contexto y borrar cache: Camilo
 
 **Semana 3**: Ghost
 
