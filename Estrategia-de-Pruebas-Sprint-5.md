@@ -9,7 +9,12 @@ Vamos a trabajar las semanas del sprint de la siguiente forma:
 
 **Semana 1**: Habitica Web y Móvil. 2 Personas se dedican a Habitica Web y 3 personas a Habitica Móvil.
 
-**Semana 2**: Wikipedia Móvil
+**Semana 2**: Wikipedia Móvil. Dos personas se encargaran de pasar los bugs de Excel a GitHub (2 horas) y los otros 3 integrantes trabajarán las 8 horas de la semana en la ejecución de pruebas automáticas y manuales:
+* Documentación de bugs en GitHub: Sergio y Catalina
+* Ejecución de Flujos E2E y Monkey: Carlos
+* Ejecución de VRT: Camilo
+* Pruebas de Aceptación: Camilo
+* Flujos manuales: Todos los integrantes
 
 **Semana 3**: Ghost
 
@@ -62,7 +67,7 @@ Dado el alcance del curso y el tiempo para implementar las pruebas para cada apl
 * Pruebas de Contexto (Solo para móviles).
 * Pruebas de internacionalización.
 * Cross-device para validar sincronización de Habitca web y móvil.
-* Paralas móviles pruebas de rotación de pantalla y de instalación.
+* Para las móviles pruebas de rotación de pantalla y de instalación.
 
 ## Pruebas Automáticas para aplicaciones web y móviles
 * Flujos E2E de los principales features para cada aplicación. Nos apoyaremos en herramientas de generación de datos para considerar diferentes escenarios positivos y negativos.
