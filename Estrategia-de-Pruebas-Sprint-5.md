@@ -13,7 +13,7 @@ Vamos a trabajar las semanas del sprint de la siguiente forma:
 * Documentación de bugs en GitHub: Sergio y Catalina
 * Ejecución de Flujos E2E y Monkey: Carlos
 * Ejecución de VRT: Camilo
-* Pruebas de Aceptación: Camilo
+* Pruebas de Accesibilidad: Camilo
 * Flujos manuales: Todos los integrantes, distribuido de la siguiente manera:
 1. Pruebas funcionales: Elkin, Catalina
 2. Internacionalización: Carlos
