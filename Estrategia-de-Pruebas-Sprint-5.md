@@ -17,10 +17,19 @@ Vamos a trabajar las semanas del sprint de la siguiente forma:
 * Flujos manuales: Todos los integrantes, distribuido de la siguiente manera:
 1. Pruebas funcionales: Elkin, Catalina
 2. Internacionalización: Carlos
-3. Cross-devide: Sergio
+3. Cross-device: Sergio
 4. Contexto y borrar cache: Camilo
 
-**Semana 3**: Ghost
+**Semana 3**: Ghost. Los integrantes trabajarán las 8 horas de la semana en la ejecución de pruebas automáticas y manuales:
+* Ejecución de Random: Carlos
+* Ejecución de VRT: Camilo
+* Pruebas de Accesibilidad: Camilo
+* Flujos manuales: Todos los integrantes, distribuido de la siguiente manera:
+1. Pruebas funcionales: Elkin, Sergio, Catalina
+2. Internacionalización: Carlos
+3. Contexto y borrar cache: Camilo
+4. cross-browser: Sergio
+5. responsive performance: Elkin
 
 **2. Enfoque**
 
@@ -47,6 +56,7 @@ Para conocer las principales a probar por favor ver el listado para cada una de 
 4. Flujos positivos y negativos de Shop.
 
 * **Ghost Web:**
+Es importante resaltar que para esta app, la mayoría del esfuerzo es con pruebas manuales ya que presentamos inconvenientes en la automatización de flujos E2E, ya que al usar cypress para actualizar valores del post, se cambiaba la url y se hacia un re-direccionamiento, este es un comportamiento de la aplicación que no se puede controlar con el framework.
 1. Crear y eliminar paginas
 2. Crear y eliminar posts
 3. Crear etiquetas
