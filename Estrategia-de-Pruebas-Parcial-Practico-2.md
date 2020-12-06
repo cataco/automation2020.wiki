@@ -36,10 +36,17 @@ Dado el alcance del curso y el tiempo para implementar las pruebas para cada apl
 Iniciaremos con una exploración manual para familiarizarnos con la aplicación e identificar el detalle de los flujos a probar.
 
 ## Pruebas Automáticas
-* Flujos E2E de los principales features para cada aplicación. Nos apoyaremos en herramientas de generación de datos para considerar diferentes escenarios positivos y negativos.
+* Flujos E2E de los principales features para cada aplicación. Nos apoyaremos en herramientas de generación de datos para considerar diferentes escenarios positivos y negativos. Los flujos serán implementados con Python y Appium. 
 * VRT para comparar versiones.
 
-# 6. Reporte de Bugs
-Vamos a reportar cada falla encontrada con las pruebas automáticas y 
+# 6. Infraestructura
+Los flujos E2E serán ejecutados de forma paralela para cubrir de manera eficiente todas las versiones de los APKs, para esto .... TODO
+
+# 7. Reporte de Bugs
+Vamos a reportar cada falla encontrada con las pruebas automáticas, vamos a identificar la versión del APK, el test que falla y el tipo de error generado con la ejecución.
+
+Adicionalmente reportaremos diferencias encontradas con el apoyo de VRT. 
+TODO LINK REPORTE
+
 
 
