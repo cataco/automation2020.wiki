@@ -8,6 +8,8 @@ Se cuenta con un tiempo total de 1 Sprints de 1 semana para cubrir pruebas autom
 
 El equipo encargado de el proceso de pruebas esta confirmado por 5 ingenieros con una dedicación semanal de 8 horas cada uno.
 
+Dividimos los flujos a automatizar entre los integrantes del equipo y de igual forma cada integrante ejecutará la suite de pruebas mínimo para 20 mutantes (cada uno).
+
 **2. Cobertura**
 
 * Se espera lograr una cobertura de flujos principales de la aplicación móvil que permitan encontrar defectos en nuevas versiones de la aplicación. Tenemos una versión estable como referencia para detectar regresiones en las nuevas versiones.
@@ -39,14 +41,19 @@ Iniciaremos con una exploración manual para familiarizarnos con la aplicación 
 * Flujos E2E de los principales features para cada aplicación. Nos apoyaremos en herramientas de generación de datos para considerar diferentes escenarios positivos y negativos. Los flujos serán implementados con Python y Appium. 
 * VRT para comparar versiones.
 
+En este [repositorio](https://github.com/cataco/parcial_mileage) se encuentra el código fuente de las pruebas.
+
 # 6. Infraestructura
-Los flujos E2E serán ejecutados de forma paralela para cubrir de manera eficiente todas las versiones de los APKs, para esto .... TODO
+Haremos ejecuciones de dos formas (según la preferencia de cada integrantes:
+* Usando un ambiente local con un Emulador Android API 25.
+* Usando la aplicación desarrollada en el curso, desplegada en un contenedor Docker con el mismo emulador.
 
 # 7. Reporte de Bugs
 Vamos a reportar cada falla encontrada con las pruebas automáticas, vamos a identificar la versión del APK, el test que falla y el tipo de error generado con la ejecución.
 
+Usaremos la herramienta [Issues](https://github.com/cataco/parcial_mileage/issues) de GitHub del mismo repositorio de las pruebas automáticas para reportarlos.
+
 Adicionalmente reportaremos diferencias encontradas con el apoyo de VRT. 
-TODO LINK REPORTE
 
 
 
