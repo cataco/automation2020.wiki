@@ -76,4 +76,4 @@ De igual forma se hace implementación de pruebas VRT para identificar posbiles 
 ![base-vs-mut2002](https://github.com/cataco/automation2020/blob/master/vrt-parcial2/origVSmut2002.png)
 
 
-
+Las imágenes anteriores corresponden al resultado de algunas de las pruebas realizadas, como se puede ver no se evidencian diferencias importantes entre las diferentes versiones probadas, este resultado se mantuvo a lo largo de más de 200 mutantes probados, por lo que se puede concluir que los mutantes no generaron alteraciones sobre la UI de la aplicación
