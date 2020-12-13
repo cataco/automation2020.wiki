@@ -57,18 +57,23 @@ De igual forma se hace implementación de pruebas VRT para identificar posbiles 
 
 #### App base vs Mutante 1234
 
-
+![base-vs-mut1234](https://github.com/cataco/automation2020/blob/master/vrt-parcial2/origVSmut1234.png)
 
 #### App base vs Mutante 501
 
+![base-vs-mut501](https://github.com/cataco/automation2020/blob/master/vrt-parcial2/origVSmut501.png)
 
 #### App base vs Mutante 47
 
+![base-vs-mut47](https://github.com/cataco/automation2020/blob/master/vrt-parcial2/origVSmut47.png)
 
 #### App base vs Mutante 4117
 
+![base-vs-mut4117](https://github.com/cataco/automation2020/blob/master/vrt-parcial2/origVSmut4117.png)
 
-### App base vs Mutante 2002
+#### App base vs Mutante 2002
+
+![base-vs-mut2002](https://github.com/cataco/automation2020/blob/master/vrt-parcial2/origVSmut2002.png)
 
 
 
