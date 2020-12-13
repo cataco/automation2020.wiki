@@ -53,7 +53,22 @@ Vamos a reportar cada falla encontrada con las pruebas automáticas, vamos a ide
 
 Usaremos la herramienta [Issues](https://github.com/cataco/parcial_mileage/issues) de GitHub del mismo repositorio de las pruebas automáticas para reportarlos.
 
-Adicionalmente reportaremos diferencias encontradas con el apoyo de VRT. 
+De igual forma se hace implementación de pruebas VRT para identificar posbiles inconsistencias sobre las principales interfaces de la aplicación. A continuación se muestran algunos resultados de dichas pruebas
+
+#### App base vs Mutante 1234
+
+
+
+#### App base vs Mutante 501
+
+
+#### App base vs Mutante 47
+
+
+#### App base vs Mutante 4117
+
+
+### App base vs Mutante 2002
 
 
 
